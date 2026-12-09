@@ -1,0 +1,326 @@
+{
+  "chosen": {
+    "alternate": "second160_if_fits",
+    "threshold": 0.55,
+    "alternate_weight": 0.75,
+    "calibration_share": 0.028683181225554105,
+    "calibration_macro_top1": 0.7879001883239172
+  },
+  "grid_calibration_only": [
+    {
+      "alternate": "second80",
+      "threshold": 0.05,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.0,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.05,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.0,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.05,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.0,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.1,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.002607561929595828,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.1,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.002607561929595828,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.1,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.002607561929595828,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.2,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.020860495436766623,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.2,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.020860495436766623,
+      "calibration_macro_top1": 0.7817796610169492
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.2,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.020860495436766623,
+      "calibration_macro_top1": 0.7796610169491526
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.3,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.05084745762711865,
+      "calibration_macro_top1": 0.7857815442561205
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.3,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.05084745762711865,
+      "calibration_macro_top1": 0.7827212806026366
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.3,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.05084745762711865,
+      "calibration_macro_top1": 0.7784839924670434
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.4,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.09908735332464146,
+      "calibration_macro_top1": 0.7857815442561205
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.4,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.09908735332464146,
+      "calibration_macro_top1": 0.7798964218455744
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.4,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.09908735332464146,
+      "calibration_macro_top1": 0.7756591337099812
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.55,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.20730117340286833,
+      "calibration_macro_top1": 0.786723163841808
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.55,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.20730117340286833,
+      "calibration_macro_top1": 0.7817796610169492
+    },
+    {
+      "alternate": "second80",
+      "threshold": 0.55,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.20730117340286833,
+      "calibration_macro_top1": 0.78060263653484
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.05,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.0,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.05,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.0,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.05,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.0,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.1,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.0,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.1,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.0,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.1,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.0,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.2,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.001303780964797914,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.2,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.001303780964797914,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.2,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.001303780964797914,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.3,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.005215123859191656,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.3,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.005215123859191656,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.3,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.005215123859191656,
+      "calibration_macro_top1": 0.7860169491525424
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.4,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.011734028683181226,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.4,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.011734028683181226,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.4,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.011734028683181226,
+      "calibration_macro_top1": 0.7869585687382298
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.55,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.028683181225554105,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.55,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.028683181225554105,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.55,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.028683181225554105,
+      "calibration_macro_top1": 0.7879001883239172
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.7,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.05215123859191656,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.7,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.05215123859191656,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.7,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.05215123859191656,
+      "calibration_macro_top1": 0.7879001883239172
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.85,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.08735332464146023,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.85,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.08735332464146023,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 0.85,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.08735332464146023,
+      "calibration_macro_top1": 0.7879001883239172
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 1.01,
+      "alternate_weight": 0.25,
+      "calibration_share": 0.1303780964797914,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 1.01,
+      "alternate_weight": 0.5,
+      "calibration_share": 0.1303780964797914,
+      "calibration_macro_top1": 0.7838983050847458
+    },
+    {
+      "alternate": "second160_if_fits",
+      "threshold": 1.01,
+      "alternate_weight": 0.75,
+      "calibration_share": 0.1303780964797914,
+      "calibration_macro_top1": 0.7879001883239172
+    }
+  ]
+}

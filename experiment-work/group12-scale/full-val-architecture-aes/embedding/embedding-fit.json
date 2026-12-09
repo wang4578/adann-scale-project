@@ -1,0 +1,537 @@
+{
+  "provenance": {
+    "trace": {
+      "n": 50000,
+      "batch_size": 64,
+      "width": 1024,
+      "steps": 4,
+      "index_sha256": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365",
+      "checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+      "torch": "2.11.0+cu128",
+      "model_sha256": "19421186c07dd018cbf3d1e12c21a94dbd35bb3bd03fa488d49c6bef93a02d01",
+      "collector_sha256": "5bb794b08f4cb16558d55c085c6852eb152f0e2076d2fd45ace0bb218d655f68",
+      "visible_devices": "GPU-f3bb7da9-035c-6ab8-8233-47621175ef5e,GPU-6ceec4ee-73cb-a2c7-242b-704838875b15"
+    },
+    "caches": [
+      {
+        "heads": [
+          "glance",
+          "focus1",
+          "focus2",
+          "focus3",
+          "focus4",
+          "global160"
+        ],
+        "dataset_index_sha256": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365",
+        "checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+        "torch": "2.11.0+cu128",
+        "flip": false,
+        "gpu_names": [
+          "NVIDIA RTX A4500",
+          "NVIDIA RTX A4500"
+        ],
+        "visible_devices": "GPU-f3bb7da9-035c-6ab8-8233-47621175ef5e,GPU-6ceec4ee-73cb-a2c7-242b-704838875b15",
+        "batch_size": 64,
+        "shard_size": 1024,
+        "n": 50000
+      },
+      {
+        "heads": [
+          "glance",
+          "focus1",
+          "focus2",
+          "focus3",
+          "focus4",
+          "global160"
+        ],
+        "dataset_index_sha256": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365",
+        "checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+        "torch": "2.11.0+cu128",
+        "flip": true,
+        "gpu_names": [
+          "NVIDIA RTX A4500",
+          "NVIDIA RTX A4500"
+        ],
+        "visible_devices": "GPU-f3bb7da9-035c-6ab8-8233-47621175ef5e,GPU-6ceec4ee-73cb-a2c7-242b-704838875b15",
+        "batch_size": 64,
+        "shard_size": 1024,
+        "n": 50000
+      },
+      {
+        "heads": [
+          "glance",
+          "focus1",
+          "focus2",
+          "focus3",
+          "focus4",
+          "global160"
+        ],
+        "dataset_index_sha256": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365",
+        "checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+        "torch": "2.11.0+cu128",
+        "flip": false,
+        "gpu_names": [
+          "NVIDIA RTX A4500",
+          "NVIDIA RTX A4500"
+        ],
+        "visible_devices": "GPU-f3bb7da9-035c-6ab8-8233-47621175ef5e,GPU-6ceec4ee-73cb-a2c7-242b-704838875b15",
+        "batch_size": 64,
+        "shard_size": 1024,
+        "n": 50000,
+        "resize_shorter": 288
+      },
+      {
+        "heads": [
+          "glance",
+          "focus1",
+          "focus2",
+          "focus3",
+          "focus4",
+          "global160"
+        ],
+        "dataset_index_sha256": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365",
+        "checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+        "torch": "2.11.0+cu128",
+        "flip": true,
+        "gpu_names": [
+          "NVIDIA RTX A4500",
+          "NVIDIA RTX A4500"
+        ],
+        "visible_devices": "GPU-f3bb7da9-035c-6ab8-8233-47621175ef5e,GPU-6ceec4ee-73cb-a2c7-242b-704838875b15",
+        "batch_size": 64,
+        "shard_size": 1024,
+        "n": 50000,
+        "resize_shorter": 288
+      }
+    ],
+    "seen_sha256": "51f1b400c609ada3ab691214119eb4f361621de228412df48e738d9e1c5e2731",
+    "teacher_sha256": "3b806a5039263dc9ee2467792956d982e9d2f9a460e8e36324a6539dd81e9070",
+    "single_sha256": "8e95730d9400ffa33906c1885a080e83e0ad9a0ef135839e117a32062cdc3e1b",
+    "comparisons_sha256": "8c9ac42af1b83d95c754ff8468d3fa9e17aea60c242031faf11a8508bdd69bc7",
+    "code_sha256": "4137fd49163d090ae46e5e8ff86ed343810d6355668d20e951009bd393217a2c",
+    "extra_sha256": "7b521f51921456511c96d126b8c266cffa3a070a305147598893477fa30697b4",
+    "training_helpers_sha256": "f7102bcd296d9e6a9d74986a150120ebc5a3407f7e7afe6ef7c8a33633582ee3"
+  },
+  "extra_split": {
+    "teacher_fit_top1": 0.7235000133514404,
+    "fit": 8000,
+    "reserved": 2000,
+    "split": "two lowest-priority SHA-256 images per class held out"
+  },
+  "trials": {
+    "fixed_tokens": [
+      {
+        "adapted": false,
+        "epoch": 1,
+        "strength": 0.5,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1908,
+          "hits5": 2245,
+          "top1": 81.32992327365729,
+          "top5": 95.69479965899403
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 1,
+        "strength": 0.75,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1908,
+          "hits5": 2245,
+          "top1": 81.32992327365729,
+          "top5": 95.69479965899403
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 1,
+        "strength": 1.0,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1908,
+          "hits5": 2245,
+          "top1": 81.32992327365729,
+          "top5": 95.69479965899403
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 1,
+        "strength": 1.25,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1908,
+          "hits5": 2245,
+          "top1": 81.32992327365729,
+          "top5": 95.69479965899403
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 3,
+        "strength": 0.5,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1909,
+          "hits5": 2245,
+          "top1": 81.37254901960785,
+          "top5": 95.69479965899403
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 3,
+        "strength": 0.75,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1909,
+          "hits5": 2247,
+          "top1": 81.37254901960785,
+          "top5": 95.78005115089515
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 3,
+        "strength": 1.0,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1911,
+          "hits5": 2248,
+          "top1": 81.45780051150895,
+          "top5": 95.82267689684569
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 3,
+        "strength": 1.25,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1912,
+          "hits5": 2250,
+          "top1": 81.50042625745951,
+          "top5": 95.9079283887468
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 5,
+        "strength": 0.5,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1910,
+          "hits5": 2247,
+          "top1": 81.41517476555839,
+          "top5": 95.78005115089515
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 5,
+        "strength": 0.75,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1911,
+          "hits5": 2250,
+          "top1": 81.45780051150895,
+          "top5": 95.9079283887468
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 5,
+        "strength": 1.0,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1912,
+          "hits5": 2250,
+          "top1": 81.50042625745951,
+          "top5": 95.9079283887468
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 5,
+        "strength": 1.25,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1909,
+          "hits5": 2249,
+          "top1": 81.37254901960785,
+          "top5": 95.86530264279625
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 8,
+        "strength": 0.5,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1911,
+          "hits5": 2248,
+          "top1": 81.45780051150895,
+          "top5": 95.82267689684569
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 8,
+        "strength": 0.75,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1912,
+          "hits5": 2249,
+          "top1": 81.50042625745951,
+          "top5": 95.86530264279625
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 8,
+        "strength": 1.0,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1910,
+          "hits5": 2250,
+          "top1": 81.41517476555839,
+          "top5": 95.9079283887468
+        }
+      },
+      {
+        "adapted": false,
+        "epoch": 8,
+        "strength": 1.25,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1908,
+          "hits5": 2251,
+          "top1": 81.32992327365729,
+          "top5": 95.95055413469736
+        }
+      }
+    ],
+    "feature_adapter": [
+      {
+        "adapted": true,
+        "epoch": 1,
+        "strength": 0.5,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1909,
+          "hits5": 2245,
+          "top1": 81.37254901960785,
+          "top5": 95.69479965899403
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 1,
+        "strength": 0.75,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1909,
+          "hits5": 2245,
+          "top1": 81.37254901960785,
+          "top5": 95.69479965899403
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 1,
+        "strength": 1.0,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1908,
+          "hits5": 2245,
+          "top1": 81.32992327365729,
+          "top5": 95.69479965899403
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 1,
+        "strength": 1.25,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1908,
+          "hits5": 2245,
+          "top1": 81.32992327365729,
+          "top5": 95.69479965899403
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 3,
+        "strength": 0.5,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1909,
+          "hits5": 2246,
+          "top1": 81.37254901960785,
+          "top5": 95.73742540494459
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 3,
+        "strength": 0.75,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1913,
+          "hits5": 2246,
+          "top1": 81.54305200341005,
+          "top5": 95.73742540494459
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 3,
+        "strength": 1.0,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1912,
+          "hits5": 2250,
+          "top1": 81.50042625745951,
+          "top5": 95.9079283887468
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 3,
+        "strength": 1.25,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1912,
+          "hits5": 2249,
+          "top1": 81.50042625745951,
+          "top5": 95.86530264279625
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 5,
+        "strength": 0.5,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1912,
+          "hits5": 2246,
+          "top1": 81.50042625745951,
+          "top5": 95.73742540494459
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 5,
+        "strength": 0.75,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1912,
+          "hits5": 2248,
+          "top1": 81.50042625745951,
+          "top5": 95.82267689684569
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 5,
+        "strength": 1.0,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1912,
+          "hits5": 2245,
+          "top1": 81.50042625745951,
+          "top5": 95.69479965899403
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 5,
+        "strength": 1.25,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1911,
+          "hits5": 2244,
+          "top1": 81.45780051150895,
+          "top5": 95.65217391304348
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 8,
+        "strength": 0.5,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1910,
+          "hits5": 2249,
+          "top1": 81.41517476555839,
+          "top5": 95.86530264279625
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 8,
+        "strength": 0.75,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1906,
+          "hits5": 2249,
+          "top1": 81.24467178175618,
+          "top5": 95.86530264279625
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 8,
+        "strength": 1.0,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1900,
+          "hits5": 2248,
+          "top1": 80.98891730605285,
+          "top5": 95.82267689684569
+        }
+      },
+      {
+        "adapted": true,
+        "epoch": 8,
+        "strength": 1.25,
+        "calibration": {
+          "n": 2346,
+          "hits1": 1892,
+          "hits5": 2245,
+          "top1": 80.64791133844842,
+          "top5": 95.69479965899403
+        }
+      }
+    ]
+  },
+  "winners": {
+    "fixed_tokens": {
+      "adapted": false,
+      "epoch": 8,
+      "strength": 0.75,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1912,
+        "hits5": 2249,
+        "top1": 81.50042625745951,
+        "top5": 95.86530264279625
+      }
+    },
+    "feature_adapter": {
+      "adapted": true,
+      "epoch": 3,
+      "strength": 0.75,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1913,
+        "hits5": 2246,
+        "top1": 81.54305200341005,
+        "top5": 95.73742540494459
+      }
+    }
+  }
+}

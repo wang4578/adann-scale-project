@@ -1,0 +1,44 @@
+{
+  "observations_per_image": 4,
+  "native_intermediates_exact": true,
+  "checks": {
+    "scores_weighted_extra": {
+      "images": 192,
+      "top1_disagreements": 0
+    },
+    "memory_weighted_original": {
+      "images": 192,
+      "top1_disagreements": 0
+    },
+    "fixed_tokens": {
+      "images": 192,
+      "top1_disagreements": 0
+    },
+    "feature_adapter": {
+      "images": 192,
+      "top1_disagreements": 0
+    },
+    "bias": {
+      "images": 192,
+      "top1_disagreements": 0
+    },
+    "state_adapter": {
+      "images": 192,
+      "top1_disagreements": 0
+    },
+    "global_query": {
+      "images": 192,
+      "top1_disagreements": 0
+    },
+    "cross_memory": {
+      "images": 192,
+      "top1_disagreements": 0
+    }
+  },
+  "model_snapshots": {
+    "targeted": "9b7a5060d80a22bdcee102317bac29c4e01096e54ffdc48d2648cf3977080dd8",
+    "embedding": "d2e42e23c0f74b6c06cf235b220ed8045ddc4faaf194df3ead45eee8a7518d58",
+    "state": "b2966860e5e2508ccc8a5aed4ccd5eb2182b20f1900c0863bdad3e4fd83be428",
+    "cross": "5419e9e9f57fd0fb4ce98079ca46c2eaa8c5b50dcd24b7aa89b82b409747e821"
+  }
+}

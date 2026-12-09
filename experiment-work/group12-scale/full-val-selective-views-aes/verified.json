@@ -1,0 +1,55 @@
+{
+  "hashes": {
+    "frozen.json": "7f3a56a948c535ccfd1be82a1381ed8c13e9d79f805edf66b8d6d20999ca44bc",
+    "metrics.json": "3fc981ab5313b0a23c708dfe4e345126b3fa4f796a45ef494af86bc93deffbf8",
+    "routes.csv.gz": "dd5ea9b707a1ac0edff3c4083a9bb356a541d9f85938a812a2cf5513d6a813e8"
+  },
+  "predictions_replayed_from_verified_4_and_8_views": true,
+  "verified_paired_intervals": true,
+  "top1_vs_unconditional_8": {
+    "25_gain": {
+      "all": {
+        "n": 50000,
+        "corrected": 98,
+        "regressed": 77,
+        "delta_pp": 0.042,
+        "ci95_pp": [
+          -0.01,
+          0.094
+        ]
+      },
+      "unseen": {
+        "n": 42209,
+        "corrected": 81,
+        "regressed": 74,
+        "delta_pp": 0.016584140823047218,
+        "ci95_pp": [
+          -0.040567694968237575,
+          0.07370064607654092
+        ]
+      }
+    },
+    "50_gain": {
+      "all": {
+        "n": 50000,
+        "corrected": 98,
+        "regressed": 77,
+        "delta_pp": 0.042,
+        "ci95_pp": [
+          -0.01,
+          0.094
+        ]
+      },
+      "unseen": {
+        "n": 42209,
+        "corrected": 81,
+        "regressed": 74,
+        "delta_pp": 0.016584140823047218,
+        "ci95_pp": [
+          -0.040567694968237575,
+          0.07370064607654092
+        ]
+      }
+    }
+  }
+}

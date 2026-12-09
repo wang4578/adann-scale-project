@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "samples_per_new_method": 600,
+  "actual_windows_verified": 4800,
+  "identical_previous_manifest": true,
+  "fixed112_all_top5_and_all_actor_actions_equal_previous": true,
+  "first_step_rgb_top5_matches_its_selected_fixed_size": true,
+  "central_first_step_without_image_padding": 208,
+  "five_repetitions_top1_identical": true,
+  "frozen_evaluated_source_hashes_unchanged": true,
+  "new_python_files_no_comments": true
+}

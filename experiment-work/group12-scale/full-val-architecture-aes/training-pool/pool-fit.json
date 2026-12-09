@@ -1,0 +1,109 @@
+{
+  "trials": [
+    {
+      "epoch": 0,
+      "strength": 0.0,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1911,
+        "hits5": 2244,
+        "top1": 81.45780051150895,
+        "top5": 95.65217391304348
+      }
+    },
+    {
+      "epoch": 1,
+      "strength": 0.3,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1917,
+        "hits5": 2244,
+        "top1": 81.71355498721228,
+        "top5": 95.65217391304348
+      }
+    },
+    {
+      "epoch": 1,
+      "strength": 0.6,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1921,
+        "hits5": 2240,
+        "top1": 81.8840579710145,
+        "top5": 95.48167092924126
+      }
+    },
+    {
+      "epoch": 1,
+      "strength": 1.0,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1913,
+        "hits5": 2233,
+        "top1": 81.54305200341005,
+        "top5": 95.18329070758739
+      }
+    },
+    {
+      "epoch": 2,
+      "strength": 0.3,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1918,
+        "hits5": 2241,
+        "top1": 81.75618073316284,
+        "top5": 95.52429667519182
+      }
+    },
+    {
+      "epoch": 2,
+      "strength": 0.6,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1919,
+        "hits5": 2237,
+        "top1": 81.79880647911338,
+        "top5": 95.3537936913896
+      }
+    },
+    {
+      "epoch": 2,
+      "strength": 1.0,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1916,
+        "hits5": 2238,
+        "top1": 81.67092924126172,
+        "top5": 95.39641943734016
+      }
+    }
+  ],
+  "winner": {
+    "epoch": 1,
+    "strength": 0.6,
+    "calibration": {
+      "n": 2346,
+      "hits1": 1921,
+      "hits5": 2240,
+      "top1": 81.8840579710145,
+      "top5": 95.48167092924126
+    }
+  },
+  "provenance": {
+    "index": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365",
+    "seen": "51f1b400c609ada3ab691214119eb4f361621de228412df48e738d9e1c5e2731",
+    "checkpoint": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+    "single": "8e95730d9400ffa33906c1885a080e83e0ad9a0ef135839e117a32062cdc3e1b",
+    "teacher": "59c713125fb834e97ba84e540464ea0b0a07de5e7d74c53ac6e5b8fdadab5f89",
+    "code": "555d20c10f5bcb5c2260cd0698eb3ea6fa6fa1fbbfbc18c6a938cebee81e63c8",
+    "pool": "f78d9747e029e8022fb40b644850ee4b5eca28f68f28b1c7f226223b9ad514d9",
+    "training_protocol": "ebab69d4d1dca2ab01d00a9596957e1668b27fd125c6695374578443f033de28",
+    "rank": 8,
+    "epochs": 2,
+    "batch_size": 12,
+    "torch": "2.11.0+cu128",
+    "device": "NVIDIA GeForce RTX 4060 Ti"
+  },
+  "fit_rows": 14812,
+  "excluded_reserve": 2000
+}

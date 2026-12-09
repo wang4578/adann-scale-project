@@ -1,0 +1,11 @@
+{
+  "paper": "Emulating Human-like Adaptive Vision for Efficient and Flexible Machine Visual Perception",
+  "official_repository": "https://github.com/LeapLabTHU/AdaptiveNN",
+  "official_commit": "020bf8d33271d7b02e2e63829e4b13d987868b89",
+  "weights_url": "https://drive.google.com/file/d/1OIPZyTozJatdd40VZKaJHsw0ShaujQ0Y/view",
+  "dataset_repository": "https://huggingface.co/datasets/Multimodal-Fatima/Imagenet1k_sample_validation",
+  "dataset_revision": "4fdd6d26a7b3f2466aa7e12dd9de3bfa4dd69a82",
+  "dataset_file": "data/validation-00000-of-00001-a9e96f2abd5573d5.parquet",
+  "dataset_rows": 3000,
+  "source_document": "D:/adaptiveNN/AdaptiveNN_\u591a\u5c3a\u5ea6\u626b\u89c6\u8bfe\u7a0b\u9879\u76ee\u65b9\u6848.docx"
+}

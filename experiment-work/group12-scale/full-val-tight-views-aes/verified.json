@@ -1,0 +1,47 @@
+{
+  "images": 50000,
+  "baseline_and_incumbent_top5_ranks_exact": true,
+  "verified_paired_intervals": true,
+  "predictions_sha256": "3e1604bd97732fe01dd9cc88c085c9951c7b4a64414e29a77f3b6627872c8bb0",
+  "counts": {
+    "all": 50000,
+    "unseen": 42209,
+    "fit": 5445,
+    "calibration": 2346,
+    "previously_used": 7791,
+    "project_small": 1106,
+    "project_large": 2559
+  },
+  "live": {
+    "checks": {
+      "same16_0123_mean_scale": {
+        "images": 192,
+        "top1_disagreements": 0,
+        "max_abs_score_delta": 2.384185791015625e-07
+      },
+      "tight16_0145_power_2": {
+        "images": 192,
+        "top1_disagreements": 0,
+        "max_abs_score_delta": 6.556510925292969e-07
+      },
+      "view20_01234_mean_terminal": {
+        "images": 192,
+        "top1_disagreements": 0,
+        "max_abs_score_delta": 9.5367431640625e-07
+      },
+      "view24_012345_power_1": {
+        "images": 192,
+        "top1_disagreements": 0,
+        "max_abs_score_delta": 2.384185791015625e-07
+      }
+    },
+    "frozen_sha256": "d094ef9c4258fd0212a8b4157c281a5278fb3e78bb4c5d717a4a482b39c7391a",
+    "gpu": "NVIDIA RTX A4500"
+  },
+  "winners": {
+    "same16": "same16_0123_mean_scale",
+    "tight16": "tight16_0145_power_2",
+    "view20": "view20_01234_mean_terminal",
+    "view24": "view24_012345_power_1"
+  }
+}

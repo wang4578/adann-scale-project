@@ -1,0 +1,166 @@
+{
+  "calibration_n": 767,
+  "test_n": 762,
+  "selected_margin": 0.0,
+  "calibration_grid": [
+    {
+      "margin": 0.0,
+      "calibration_macro_top1": 78.38983050847457,
+      "switched": 240
+    },
+    {
+      "margin": 0.01009257510304451,
+      "calibration_macro_top1": 78.17796610169492,
+      "switched": 180
+    },
+    {
+      "margin": 0.023805761709809303,
+      "calibration_macro_top1": 77.98964218455744,
+      "switched": 120
+    },
+    {
+      "margin": 0.04477072134613991,
+      "calibration_macro_top1": 78.08380414312617,
+      "switched": 60
+    },
+    {
+      "margin": 0.07698126137256622,
+      "calibration_macro_top1": 78.08380414312617,
+      "switched": 24
+    },
+    {
+      "margin": null,
+      "calibration_macro_top1": 78.17796610169492,
+      "switched": 0
+    }
+  ],
+  "fixations": 2,
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+  "manifest_sha256": "9534066734e21b61a972c5066d7e7ec5522748f783959ba9dcbb1f4c3d8e49c7",
+  "test": {
+    "fixed112": {
+      "overall": {
+        "n": 762,
+        "corrected": 0,
+        "regressed": 0,
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "correct": 599,
+        "top1_pct": 78.60892388451444,
+        "changed_scale": 0
+      },
+      "small": {
+        "n": 259,
+        "corrected": 0,
+        "regressed": 0,
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "correct": 187,
+        "top1_pct": 72.2007722007722,
+        "changed_scale": 0
+      },
+      "large": {
+        "n": 503,
+        "corrected": 0,
+        "regressed": 0,
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "correct": 412,
+        "top1_pct": 81.90854870775348,
+        "changed_scale": 0
+      }
+    },
+    "second_rgb": {
+      "overall": {
+        "n": 762,
+        "corrected": 6,
+        "regressed": 3,
+        "delta_pp": 0.39370078740157477,
+        "ci95_pp": [
+          -0.41266895540373094,
+          1.3062883940324705
+        ],
+        "correct": 602,
+        "top1_pct": 79.00262467191601,
+        "changed_scale": 262
+      },
+      "small": {
+        "n": 259,
+        "corrected": 2,
+        "regressed": 0,
+        "delta_pp": 0.7722007722007722,
+        "ci95_pp": [
+          0.0,
+          2.5397497982243746
+        ],
+        "correct": 189,
+        "top1_pct": 72.97297297297297,
+        "changed_scale": 99
+      },
+      "large": {
+        "n": 503,
+        "corrected": 4,
+        "regressed": 3,
+        "delta_pp": 0.19880715705765406,
+        "ci95_pp": [
+          -0.784352247775338,
+          1.2915526784578193
+        ],
+        "correct": 413,
+        "top1_pct": 82.10735586481114,
+        "changed_scale": 163
+      }
+    },
+    "thresholded_second_rgb": {
+      "overall": {
+        "n": 762,
+        "corrected": 6,
+        "regressed": 3,
+        "delta_pp": 0.39370078740157477,
+        "ci95_pp": [
+          -0.41266895540373094,
+          1.3062883940324705
+        ],
+        "correct": 602,
+        "top1_pct": 79.00262467191601,
+        "changed_scale": 262
+      },
+      "small": {
+        "n": 259,
+        "corrected": 2,
+        "regressed": 0,
+        "delta_pp": 0.7722007722007722,
+        "ci95_pp": [
+          0.0,
+          2.5397497982243746
+        ],
+        "correct": 189,
+        "top1_pct": 72.97297297297297,
+        "changed_scale": 99
+      },
+      "large": {
+        "n": 503,
+        "corrected": 4,
+        "regressed": 3,
+        "delta_pp": 0.19880715705765406,
+        "ci95_pp": [
+          -0.784352247775338,
+          1.2915526784578193
+        ],
+        "correct": 413,
+        "top1_pct": 82.10735586481114,
+        "changed_scale": 163
+      }
+    }
+  }
+}

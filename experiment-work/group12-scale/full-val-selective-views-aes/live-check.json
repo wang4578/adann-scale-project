@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "25_gain": {
+      "images": 192,
+      "mirror_calls": 43,
+      "route_disagreements": 0,
+      "top1_disagreements": 2
+    },
+    "50_gain": {
+      "images": 192,
+      "mirror_calls": 89,
+      "route_disagreements": 0,
+      "top1_disagreements": 0
+    }
+  },
+  "frozen_sha256": "7f3a56a948c535ccfd1be82a1381ed8c13e9d79f805edf66b8d6d20999ca44bc",
+  "gpu": "NVIDIA RTX A4500"
+}

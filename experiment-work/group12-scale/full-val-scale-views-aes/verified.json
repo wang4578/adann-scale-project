@@ -1,0 +1,59 @@
+{
+  "images": 50000,
+  "verified_previous_ranks_exact": {
+    "original_focus4": "baseline4",
+    "previous_fusion": "4_with_global_confidence_gate"
+  },
+  "group_counts": {
+    "all": 50000,
+    "fit": 5445,
+    "calibration": 2346,
+    "unseen": 42209,
+    "previously_used": 7791,
+    "project_small": 1106,
+    "project_large": 2559
+  },
+  "verified_confidence_intervals": true,
+  "winners": {
+    "12": "wide12_hybrid_0.5",
+    "16": "wide16_hybrid_0.2"
+  },
+  "live_check": {
+    "checks": {
+      "wide12_hybrid_0.5": {
+        "images": 192,
+        "top1_disagreements": 0,
+        "max_abs_score_delta": 3.814697265625e-06
+      },
+      "wide16_hybrid_0.2": {
+        "images": 192,
+        "top1_disagreements": 0,
+        "max_abs_score_delta": 1.9073486328125e-06
+      }
+    },
+    "gpu": "NVIDIA RTX A4500",
+    "frozen_sha256": "3b806a5039263dc9ee2467792956d982e9d2f9a460e8e36324a6539dd81e9070"
+  },
+  "frozen_sha256": "3b806a5039263dc9ee2467792956d982e9d2f9a460e8e36324a6539dd81e9070",
+  "predictions_sha256": "8c9ac42af1b83d95c754ff8468d3fa9e17aea60c242031faf11a8508bdd69bc7",
+  "16_vs_12_paired_top1": {
+    "all": {
+      "delta_pp": 0.094,
+      "ci95_pp": [
+        0.026,
+        0.164
+      ],
+      "corrected": 177,
+      "regressed": 130
+    },
+    "unseen": {
+      "delta_pp": 0.10187400791300434,
+      "ci95_pp": [
+        0.025987433907191076,
+        0.1820598010619551
+      ],
+      "corrected": 153,
+      "regressed": 110
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "samples_per_method": 600,
+  "actual_crop_windows_checked": 3600,
+  "score_and_evaluator_hashes_unchanged_since_protocol": true,
+  "paired_class_selection_verified": true,
+  "metric_counts_recomputed_from_predictions": true,
+  "five_repetitions_top1_identical": true,
+  "new_python_files_have_no_comments": true
+}

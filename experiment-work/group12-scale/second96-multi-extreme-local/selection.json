@@ -1,0 +1,13 @@
+{
+  "exact_single_box_counts": {
+    "large": 2559,
+    "small": 1106
+  },
+  "exact_single_box_unseen": 0,
+  "multi_box_unseen_counts": {
+    "large": 218,
+    "small": 211
+  },
+  "excluded_images": 7362,
+  "definition": "Same ImageNet class for every box, all retain at least 80%, size from union of clipped boxes"
+}

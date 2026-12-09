@@ -1,0 +1,26 @@
+{
+  "prediction_matches": {
+    "2_temporal_learned_logits": {
+      "tested": 192,
+      "max_abs_score_delta": 9.5367431640625e-07,
+      "top1_disagreements": 0
+    },
+    "2_with_global_probabilities": {
+      "tested": 192,
+      "max_abs_score_delta": 5.364418029785156e-07,
+      "top1_disagreements": 0
+    },
+    "4_temporal_confidence_gate": {
+      "tested": 192,
+      "max_abs_score_delta": 5.960464477539062e-07,
+      "top1_disagreements": 0
+    },
+    "4_with_global_confidence_gate": {
+      "tested": 192,
+      "max_abs_score_delta": 5.960464477539062e-07,
+      "top1_disagreements": 0
+    }
+  },
+  "prefix_heads_exact": true,
+  "gpu": "NVIDIA RTX A4500"
+}

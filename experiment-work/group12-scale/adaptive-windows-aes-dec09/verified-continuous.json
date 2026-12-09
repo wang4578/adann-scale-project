@@ -1,0 +1,10 @@
+{
+  "verified_n": 50000,
+  "holdout_n": 42209,
+  "paired_metrics_recomputed": true,
+  "sha256": "bcf7604fec6cf9b99b423f30f7b14adb09a4503e0104e2c062c31021f429cc50",
+  "fixed112_top1_disagreements_vs_previous": {
+    "terminal": 1,
+    "fused": 0
+  }
+}

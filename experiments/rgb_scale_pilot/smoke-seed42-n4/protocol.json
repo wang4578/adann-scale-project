@@ -1,0 +1,72 @@
+{
+  "selection_sha256": "cc390345c6d3216e76fb168acd652392d79a078cda29f6cde55ab50e84da5868",
+  "scale_config": {
+    "sides": [
+      112,
+      80,
+      160
+    ],
+    "gradient_weight": 0.5,
+    "variation_weight": 0.25,
+    "prior_weight": 0.05,
+    "inner_fraction": 0.6
+  },
+  "model_config": {
+    "seq_len": 4,
+    "feature_in_chans": 384,
+    "recover_n": 5,
+    "remaining_blocks": 4,
+    "glance_input_size": 112,
+    "glance_net_depth": 12,
+    "glance_net_mlp_ratio": 4,
+    "glance_net_drop_path": 0.1,
+    "focus_patch_size": 112,
+    "focus_net_reg_size": 160,
+    "focus_net_depth": 12,
+    "focus_net_mlp_ratio": 4,
+    "focus_net_drop_path": 0.1,
+    "multi_cls_drop_path": 0.1,
+    "policy_net_hidden_chans": 128,
+    "policy_net_kernel_size": 3,
+    "num_classes": 1000
+  },
+  "args": {
+    "group_size": 4,
+    "seed": 42,
+    "steps": 2,
+    "batch_size": 16,
+    "timing_repeats": 1,
+    "methods": [
+      "fixed",
+      "rgb",
+      "random"
+    ],
+    "data_root": "D:\\adaptiveNN\\data\\imagenet",
+    "checkpoint": "D:\\adaptiveNN\\AdaptiveNN_ckpt.pth",
+    "output": null,
+    "device": "auto",
+    "smoke": true
+  },
+  "checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+  "data_root": "D:\\adaptiveNN\\data\\imagenet",
+  "output": "D:\\adaptiveNN\\adann-scale-project\\experiments\\rgb_scale_pilot\\smoke-seed42-n4",
+  "code_sha256": {
+    "adann\\evaluate_rgb_scale.py": "0cd7a7b45f0ba07ad3e5722c6845f82536e4a26d722afde78d655bc91f60b39c",
+    "adann\\models\\rgb_scale.py": "28309bef0b3dbdead85dbb0a6ed680f5c092dac153f84e74b022313357a03372",
+    "adann\\models\\dynamic_deitS.py": "5496cb8287fb0df696967b111fd9e255cde8bec717179f2f44b8cf703771fe5b"
+  },
+  "git_commit": "4d670606744c085297557919b5ecbeb24e038d80",
+  "git_status": "?? adann/evaluate_rgb_scale.py\n?? adann/models/rgb_scale.py\n?? adann/tests/\n?? experiments/",
+  "gpu_initial_load": "NVIDIA GeForce RTX 4060 Ti, 8188 MiB, 7449 MiB, 100 %",
+  "cpu_logical_count": 20,
+  "torch": "2.11.0+cu128",
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4060 Ti",
+  "precision": "CUDA float16 autocast",
+  "timing_scope": "synchronized full forward including selector, trace creation and auxiliary full-image branch; excludes image decode, H2D and CPU trace copies",
+  "timing_unit": "amortized batch-forward milliseconds per image, not single-image latency",
+  "fixed_timing_note": "fixed uses the verified-equivalent subclass with crop tracing, not bare upstream timing",
+  "bootstrap": "10000 paired resamples of class clusters, seed fixed, preserve small/large class pairing",
+  "training": "none",
+  "ground_truth_use": "sample grouping and metrics only, never passed to model"
+}

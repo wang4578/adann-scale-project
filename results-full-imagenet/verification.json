@@ -1,0 +1,11 @@
+{
+  "samples": 50000,
+  "classes": 1000,
+  "samples_per_class": 50,
+  "unique_shard_row_pairs": 50000,
+  "metrics_recomputed_from_saved_predictions": true,
+  "all_prediction_labels_match_parquet": true,
+  "canonical_label_mapping_verified": true,
+  "strict_official_checkpoint_loaded": true,
+  "file_sizes_match_pinned_manifest": true
+}

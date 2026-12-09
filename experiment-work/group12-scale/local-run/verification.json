@@ -1,0 +1,30 @@
+{
+  "checked_distinct_classes_per_split": true,
+  "previous_pilot_images_excluded": true,
+  "metric_and_scale_counts_recomputed": true,
+  "test_images": 762,
+  "learned_top1_class_changes": 1,
+  "learned_window_changes": [
+    [
+      "large",
+      80,
+      5
+    ],
+    [
+      "large",
+      160,
+      22
+    ],
+    [
+      "small",
+      80,
+      2
+    ],
+    [
+      "small",
+      160,
+      21
+    ]
+  ],
+  "script_sha256": "fbbb5fdc5ccbe81d040d58cbe84ca7685d300ae5e1c9fd03cc7b4d8367a15be6"
+}

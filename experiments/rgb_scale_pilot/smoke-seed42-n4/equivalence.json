@@ -1,0 +1,8 @@
+{
+  "strict_load": "<All keys matched successfully>",
+  "identical_state_dict_keys": true,
+  "bitwise_equal_logits_and_actions": {
+    "fixed": true,
+    "rgb_112_only": true
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "verified_n": 50000,
+  "unseen": 42209,
+  "all_reference_ranks_match": true,
+  "paired_intervals_recomputed": true,
+  "predictions_sha256": "1e8927215416dd98d17aa07b109a6d123132ea3d2cf88e754f2b3c7f429f4a15"
+}

@@ -1,0 +1,7 @@
+{
+  "original_index_sha256": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365",
+  "archive_sha256": "f0c37fdf925916b19ea1323cd9a2208cdb6959ba2c32eef2a7fc393835c9ca7c",
+  "kept": 10000,
+  "excluded": [],
+  "usage": "additional training only"
+}

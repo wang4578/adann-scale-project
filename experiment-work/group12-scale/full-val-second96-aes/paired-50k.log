@@ -1,0 +1,73 @@
+Customized timm !!!!
+FULL 50000 UNSEEN 42209
+Configs of glance_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+Configs of focus_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+multi_cls_drop_path: 0.1
+Configs of glance_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+Configs of focus_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+multi_cls_drop_path: 0.1
+Configs of glance_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+Configs of focus_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+multi_cls_drop_path: 0.1
+original_input_size: 288
+reg_input_size 160
+original_input_size: 288
+reg_input_size 160
+original_input_size: 288
+reg_input_size 160
+CHECKED 1024/50000
+CHECKED 2048/50000
+CHECKED 3072/50000
+CHECKED 4096/50000
+CHECKED 5120/50000
+CHECKED 6144/50000
+CHECKED 7168/50000
+CHECKED 8192/50000
+CHECKED 9216/50000
+CHECKED 10240/50000
+CHECKED 11264/50000
+CHECKED 12288/50000
+CHECKED 13312/50000
+CHECKED 14336/50000
+CHECKED 15360/50000
+CHECKED 16384/50000
+CHECKED 17408/50000
+CHECKED 18432/50000
+CHECKED 19456/50000
+CHECKED 20480/50000
+CHECKED 21504/50000
+CHECKED 22528/50000
+CHECKED 23552/50000
+CHECKED 24576/50000
+CHECKED 25600/50000
+CHECKED 26624/50000
+CHECKED 27648/50000
+CHECKED 28672/50000
+CHECKED 29696/50000
+CHECKED 30720/50000
+CHECKED 31744/50000
+CHECKED 32768/50000
+CHECKED 33792/50000
+CHECKED 34816/50000
+CHECKED 35840/50000
+CHECKED 36864/50000
+CHECKED 37888/50000
+CHECKED 38912/50000
+CHECKED 39936/50000
+CHECKED 40960/50000
+CHECKED 41984/50000
+CHECKED 43008/50000
+CHECKED 44032/50000
+CHECKED 45056/50000
+CHECKED 46080/50000
+CHECKED 47104/50000
+CHECKED 48128/50000
+CHECKED 49152/50000
+CHECKED 50000/50000
+COMPLETE {"config": {"checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316", "index_sha256": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365", "seen_manifests_sha256": [], "seen_lists_sha256": ["51f1b400c609ada3ab691214119eb4f361621de228412df48e738d9e1c5e2731"], "batch_size": 64, "shard_size": 1024, "torch": "2.11.0+cu128", "gpu": "NVIDIA RTX A4500", "gpu_devices": ["NVIDIA RTX A4500", "NVIDIA RTX A4500"], "cuda_visible_devices": "GPU-f3bb7da9-035c-6ab8-8233-47621175ef5e,GPU-6ceec4ee-73cb-a2c7-242b-704838875b15", "baseline_sides": [112, 112, 112, 112], "test_sides": [112, 96, 112, 112]}, "evaluated": 50000, "previously_used": 7791, "groups": {"all": {"n": 50000, "stages": {"glance": {"fixed_correct": 36979, "second96_correct": 36979, "fixed_top1_pct": 73.958, "second96_top1_pct": 73.958, "fixed_top5_pct": 91.89, "second96_top5_pct": 91.89, "delta_pp": 0.0}, "focus1": {"fixed_correct": 39757, "second96_correct": 39757, "fixed_top1_pct": 79.514, "second96_top1_pct": 79.514, "fixed_top5_pct": 94.634, "second96_top5_pct": 94.634, "delta_pp": 0.0}, "focus2": {"fixed_correct": 40581, "second96_correct": 40477, "fixed_top1_pct": 81.162, "second96_top1_pct": 80.95400000000001, "fixed_top5_pct": 95.42399999999999, "second96_top5_pct": 95.37400000000001, "delta_pp": -0.208, "n": 50000, "corrected": 551, "regressed": 655, "ci95_pp": [-0.34804999999999997, -0.072]}, "focus3": {"fixed_correct": 40920, "second96_correct": 40844, "fixed_top1_pct": 81.84, "second96_top1_pct": 81.688, "fixed_top5_pct": 95.794, "second96_top5_pct": 95.734, "delta_pp": -0.15199999999999658}, "focus4": {"fixed_correct": 41140, "second96_correct": 41075, "fixed_top1_pct": 82.28, "second96_top1_pct": 82.15, "fixed_top5_pct": 95.93, "second96_top5_pct": 95.872, "delta_pp": -0.13, "n": 50000, "corrected": 679, "regressed": 744, "ci95_pp": [-0.274, 0.008]}}}, "unseen": {"n": 42209, "stages": {"glance": {"fixed_correct": 31517, "second96_correct": 31517, "fixed_top1_pct": 74.66890947428274, "second96_top1_pct": 74.66890947428274, "fixed_top5_pct": 92.48738420715961, "second96_top5_pct": 92.48738420715961, "delta_pp": 0.0}, "focus1": {"fixed_correct": 33819, "second96_correct": 33819, "fixed_top1_pct": 80.12272264209055, "second96_top1_pct": 80.12272264209055, "fixed_top5_pct": 95.06029519770665, "second96_top5_pct": 95.06029519770665, "delta_pp": 0.0}, "focus2": {"fixed_correct": 34492, "second96_correct": 34398, "fixed_top1_pct": 81.7171693240778, "second96_top1_pct": 81.49446800445402, "fixed_top5_pct": 95.78052074202185, "second96_top5_pct": 95.72602999360326, "delta_pp": -0.2227013196237769, "n": 42209, "corrected": 459, "regressed": 553, "ci95_pp": [-0.37244370724889503, -0.07600440226712799]}, "focus3": {"fixed_correct": 34752, "second96_correct": 34690, "fixed_top1_pct": 82.33315169750527, "second96_top1_pct": 82.18626359307257, "fixed_top5_pct": 96.1003577436092, "second96_top5_pct": 96.04112866924116, "delta_pp": -0.1468881044326964}, "focus4": {"fixed_correct": 34918, "second96_correct": 34867, "fixed_top1_pct": 82.72643275130896, "second96_top1_pct": 82.6056054395982, "fixed_top5_pct": 96.19512426259801, "second96_top5_pct": 96.13826435120471, "delta_pp": -0.12082731171077259, "n": 42209, "corrected": 567, "regressed": 618, "ci95_pp": [-0.2776596931180368, 0.030802848028040775]}}}}}

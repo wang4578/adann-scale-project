@@ -1,0 +1,61 @@
+{
+  "verified_sha256": {
+    "frozen.json": "8e95730d9400ffa33906c1885a080e83e0ad9a0ef135839e117a32062cdc3e1b",
+    "metrics.json": "67bc91af6fe41740cdbf7acda78f53c4c771a0559dec38c05e4e792b2a306901",
+    "predictions.csv.gz": "cab60dfcc87ea4a4b5cbe920010a1626c9f6941d38f3caa186d0e0ccb8f7e47c",
+    "live-check.json": "359378fb60270d9fdbf79309d845749442844bbc9ceaaccf69c23a404c6e39a8"
+  },
+  "images": 50000,
+  "sets": {
+    "all": 50000,
+    "fit": 5445,
+    "calibration": 2346,
+    "previously_used": 7791,
+    "unseen": 42209,
+    "project_small": 1106,
+    "project_large": 2559
+  },
+  "baseline_vs_previous_full_run_disagreements": {
+    "2": {
+      "top1_class": 0,
+      "top5_correct": 0
+    },
+    "4": {
+      "top1_class": 0,
+      "top5_correct": 0
+    }
+  },
+  "verified_candidates": [
+    "2_temporal_learned_logits",
+    "2_with_global_probabilities",
+    "4_temporal_confidence_gate",
+    "4_with_global_confidence_gate"
+  ],
+  "resampled_all_paired_intervals": true,
+  "actual_budget_prefix_checks": {
+    "prediction_matches": {
+      "2_temporal_learned_logits": {
+        "tested": 192,
+        "max_abs_score_delta": 9.5367431640625e-07,
+        "top1_disagreements": 0
+      },
+      "2_with_global_probabilities": {
+        "tested": 192,
+        "max_abs_score_delta": 5.364418029785156e-07,
+        "top1_disagreements": 0
+      },
+      "4_temporal_confidence_gate": {
+        "tested": 192,
+        "max_abs_score_delta": 5.960464477539062e-07,
+        "top1_disagreements": 0
+      },
+      "4_with_global_confidence_gate": {
+        "tested": 192,
+        "max_abs_score_delta": 5.960464477539062e-07,
+        "top1_disagreements": 0
+      }
+    },
+    "prefix_heads_exact": true,
+    "gpu": "NVIDIA RTX A4500"
+  }
+}
