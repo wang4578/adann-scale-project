@@ -1,0 +1,226 @@
+{
+  "trials": [
+    {
+      "encoder": "original",
+      "loop": false,
+      "actor": false,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1908,
+        "hits5": 2245,
+        "top1": 81.32992327365729,
+        "top5": 95.69479965899403
+      }
+    },
+    {
+      "encoder": "original",
+      "loop": false,
+      "actor": true,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1908,
+        "hits5": 2244,
+        "top1": 81.32992327365729,
+        "top5": 95.65217391304348
+      }
+    },
+    {
+      "encoder": "original",
+      "loop": true,
+      "actor": false,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1923,
+        "hits5": 2251,
+        "top1": 81.9693094629156,
+        "top5": 95.95055413469736
+      }
+    },
+    {
+      "encoder": "original",
+      "loop": true,
+      "actor": true,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1917,
+        "hits5": 2249,
+        "top1": 81.71355498721228,
+        "top5": 95.86530264279625
+      }
+    },
+    {
+      "encoder": "merged",
+      "loop": false,
+      "actor": false,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1919,
+        "hits5": 2243,
+        "top1": 81.79880647911338,
+        "top5": 95.60954816709292
+      }
+    },
+    {
+      "encoder": "merged",
+      "loop": false,
+      "actor": true,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1917,
+        "hits5": 2242,
+        "top1": 81.71355498721228,
+        "top5": 95.56692242114237
+      }
+    },
+    {
+      "encoder": "merged",
+      "loop": true,
+      "actor": false,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1905,
+        "hits5": 2239,
+        "top1": 81.20204603580562,
+        "top5": 95.4390451832907
+      }
+    },
+    {
+      "encoder": "merged",
+      "loop": true,
+      "actor": true,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1907,
+        "hits5": 2242,
+        "top1": 81.28729752770674,
+        "top5": 95.56692242114237
+      }
+    },
+    {
+      "encoder": "multi_teacher",
+      "loop": false,
+      "actor": false,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1919,
+        "hits5": 2242,
+        "top1": 81.79880647911338,
+        "top5": 95.56692242114237
+      }
+    },
+    {
+      "encoder": "multi_teacher",
+      "loop": false,
+      "actor": true,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1911,
+        "hits5": 2242,
+        "top1": 81.45780051150895,
+        "top5": 95.56692242114237
+      }
+    },
+    {
+      "encoder": "multi_teacher",
+      "loop": true,
+      "actor": false,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1901,
+        "hits5": 2239,
+        "top1": 81.03154305200341,
+        "top5": 95.4390451832907
+      }
+    },
+    {
+      "encoder": "multi_teacher",
+      "loop": true,
+      "actor": true,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1898,
+        "hits5": 2243,
+        "top1": 80.90366581415175,
+        "top5": 95.60954816709292
+      }
+    },
+    {
+      "encoder": "continued",
+      "loop": false,
+      "actor": false,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1920,
+        "hits5": 2242,
+        "top1": 81.84143222506394,
+        "top5": 95.56692242114237
+      }
+    },
+    {
+      "encoder": "continued",
+      "loop": false,
+      "actor": true,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1916,
+        "hits5": 2242,
+        "top1": 81.67092924126172,
+        "top5": 95.56692242114237
+      }
+    },
+    {
+      "encoder": "continued",
+      "loop": true,
+      "actor": false,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1907,
+        "hits5": 2240,
+        "top1": 81.28729752770674,
+        "top5": 95.48167092924126
+      }
+    },
+    {
+      "encoder": "continued",
+      "loop": true,
+      "actor": true,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1905,
+        "hits5": 2243,
+        "top1": 81.20204603580562,
+        "top5": 95.60954816709292
+      }
+    }
+  ],
+  "winner": {
+    "encoder": "original",
+    "loop": true,
+    "actor": false,
+    "calibration": {
+      "n": 2346,
+      "hits1": 1923,
+      "hits5": 2251,
+      "top1": 81.9693094629156,
+      "top5": 95.95055413469736
+    }
+  },
+  "provenance": {
+    "checkpoint": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+    "single": "8e95730d9400ffa33906c1885a080e83e0ad9a0ef135839e117a32062cdc3e1b",
+    "recurrent": "3a69ae24b5f9ee44100b7838fbc6bafa34cc2a0068e00c0f6d5117d68767b679",
+    "joint": "47dd71f5e04aa108c58a8b62dc731759d3ae6b4018133ea1b9aa5ac40d9af69a",
+    "student": "0df74496e2700024f5255ec99a3a3d7a1a140b99f46e4cc9e29a6d6a7a9668a2",
+    "embedding": "d2e42e23c0f74b6c06cf235b220ed8045ddc4faaf194df3ead45eee8a7518d58",
+    "state": "b2966860e5e2508ccc8a5aed4ccd5eb2182b20f1900c0863bdad3e4fd83be428",
+    "cross": "5419e9e9f57fd0fb4ce98079ca46c2eaa8c5b50dcd24b7aa89b82b409747e821",
+    "comparisons": "8c9ac42af1b83d95c754ff8468d3fa9e17aea60c242031faf11a8508bdd69bc7",
+    "actor": "452a5cfaee7cdac0d0a697e8f72b5f4c483b9263bef7dfb2a930a9c15a7e091d",
+    "merged": "2f5cc95fc916704b2788f2f7dab9f7833b6043f4b48a51fd6ac2730238a36dea",
+    "multi_teacher": "c7fb39dcc2d8b964ea3f22b306d9dfede5fdaff4bcbb6e3bb16c93b4cc17248e",
+    "continued": "8e84dc876835dfddb24c14c60562ba2a5d93eb6aad9c40b1accc84e7c228cd78",
+    "index": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365",
+    "seen": "51f1b400c609ada3ab691214119eb4f361621de228412df48e738d9e1c5e2731",
+    "code": "a1cb4b1ef231a57c47d9499dd0a0c72f4d23870cae2d3aebb66b935a0795ae50"
+  }
+}

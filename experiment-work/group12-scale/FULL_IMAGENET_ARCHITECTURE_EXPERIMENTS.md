@@ -200,3 +200,26 @@ $config = @(
 & .\.venv\Scripts\python.exe -u adann-scale-project/adann/evaluate_mobile_global.py --phase fit @config
 & .\.venv\Scripts\python.exe -u adann-scale-project/adann/evaluate_mobile_global.py --phase evaluate @config
 ```
+
+## 联合架构的开发集明细
+
+交接报告生成后从 AES 取回了 [冻结配置](full-val-architecture-aes/stack/stack-frozen.json)。16 个候选在相同的 2,346 张开发图上比较，胜出者用原编码器、门控回写加记忆及原选点。附有 [胜出配置的全量指标](full-val-architecture-aes/stack/metrics.json)。
+
+| 编码器 | 门控回写及独立记忆 | 蒸馏选点 | 开发 Top-1 | 开发 Top-5 |
+| --- | --- | --- | ---: | ---: |
+| 原局部编码器 | 原版 | 原版 | 81.330% | 95.695% |
+| 原局部编码器 | 原版 | 启用 | 81.330% | 95.652% |
+| 原局部编码器 | 启用 | 原版 | 81.969% | 95.951% |
+| 原局部编码器 | 启用 | 启用 | 81.714% | 95.865% |
+| 四视角蒸馏 | 原版 | 原版 | 81.799% | 95.610% |
+| 四视角蒸馏 | 原版 | 启用 | 81.714% | 95.567% |
+| 四视角蒸馏 | 启用 | 原版 | 81.202% | 95.439% |
+| 四视角蒸馏 | 启用 | 启用 | 81.287% | 95.567% |
+| multi_teacher | 原版 | 原版 | 81.799% | 95.567% |
+| multi_teacher | 原版 | 启用 | 81.458% | 95.567% |
+| multi_teacher | 启用 | 原版 | 81.032% | 95.439% |
+| multi_teacher | 启用 | 启用 | 80.904% | 95.610% |
+| 继续四视角蒸馏 | 原版 | 原版 | 81.841% | 95.567% |
+| 继续四视角蒸馏 | 原版 | 启用 | 81.671% | 95.567% |
+| 继续四视角蒸馏 | 启用 | 原版 | 81.287% | 95.482% |
+| 继续四视角蒸馏 | 启用 | 启用 | 81.202% | 95.610% |
