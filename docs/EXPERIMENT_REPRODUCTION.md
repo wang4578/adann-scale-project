@@ -56,4 +56,4 @@ done
 | 原路径分类融合、双路与四路视角、按需镜像、紧裁剪 | [分类融合](../experiment-work/group12-scale/FULL_IMAGENET_READOUT_FUSION.md)、[多视角](../experiment-work/group12-scale/FULL_IMAGENET_VIEW_FRONTIER.md) 和 [紧裁剪](../experiment-work/group12-scale/FULL_IMAGENET_TIGHT_VIEW_COMPARISON.md) |
 | 覆盖感知选点、回写、记忆、蒸馏和全图分支 | [选点](../experiment-work/group12-scale/FULL_IMAGENET_COVERAGE_ACTOR.md) 和 [架构对照](../experiment-work/group12-scale/FULL_IMAGENET_ARCHITECTURE_EXPERIMENTS.md) |
 
-已归档的逐图文件与权重、冻结配置和校验记录放在对应实验目录。部分 AES 逐图文件目前只有指标、配置和校验摘要，远端 SSH 握手超时，详见 [逐眼窗口存档](../experiment-work/group12-scale/WINDOW_RESULT_ARCHIVE.md)。反事实中间特征、原图及大模型权重可按上述入口重建。
+结果目录包含最终逐图预测、汇总、冻结配置和复核文件。[逐眼窗口存档](../experiment-work/group12-scale/WINDOW_RESULT_ARCHIVE.md)记录原始逐图表的校验值。反事实中间特征、原图及大模型权重可按上述入口重建。

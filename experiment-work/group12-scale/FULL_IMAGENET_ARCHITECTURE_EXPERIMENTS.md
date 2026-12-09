@@ -223,3 +223,15 @@ $config = @(
 | 继续四视角蒸馏 | 原版 | 启用 | 81.671% | 95.567% |
 | 继续四视角蒸馏 | 启用 | 原版 | 81.287% | 95.482% |
 | 继续四视角蒸馏 | 启用 | 启用 | 81.202% | 95.610% |
+
+## 补齐的训练和全量结果归档
+
+交接报告写完后，从 AES 恢复了如下训练配置及逐图全量证据。每份逐图表的 SHA-256 已与对应指标文件核对。
+
+| 路线 | 冻结配置 | 全量指标与逐图预测 |
+| --- | --- | --- |
+| 第三、四眼选点蒸馏 | [冻结规则或权重](full-val-architecture-aes/actor/policy-frozen.pt) | [指标](full-val-architecture-aes/actor/metrics.json) · [预测](full-val-architecture-aes/actor/predictions.csv.gz) |
+| 四视角蒸馏编码器 | [冻结规则或权重](full-val-architecture-aes/merged-distill/merged-frozen.pt) | [指标](full-val-architecture-aes/merged-distill/metrics.json) · [预测](full-val-architecture-aes/merged-distill/predictions.csv.gz) |
+| 原教师继续蒸馏 | [冻结规则或权重](full-val-architecture-aes/merged-continued/merged-frozen.pt) | [指标](full-val-architecture-aes/merged-continued/metrics.json) · [预测](full-val-architecture-aes/merged-continued/predictions.csv.gz) |
+| 混合外部教师 | [冻结规则或权重](full-val-architecture-aes/merged-teacher/merged-frozen.pt) | [指标](full-val-architecture-aes/merged-teacher/metrics.json) · [预测](full-val-architecture-aes/merged-teacher/predictions.csv.gz) |
+| 回写、记忆、选点和编码器组合 | [冻结规则或权重](full-val-architecture-aes/stack/stack-frozen.json) | [指标](full-val-architecture-aes/stack/metrics.json) · [预测](full-val-architecture-aes/stack/predictions.csv.gz) |
