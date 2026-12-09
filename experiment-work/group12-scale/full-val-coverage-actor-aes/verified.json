@@ -1,0 +1,19 @@
+{
+  "images": 50000,
+  "paired_counts_and_intervals_verified": true,
+  "verified_prior_ranks_exact": true,
+  "proposed_coordinate_disagreements": 0,
+  "routes": {
+    "no_coverage": {
+      "fallback_count": 44870,
+      "fallback_native_class_disagreements": 0,
+      "fallback_fused_class_disagreements": 0
+    },
+    "with_coverage": {
+      "fallback_count": 13235,
+      "fallback_native_class_disagreements": 0,
+      "fallback_fused_class_disagreements": 0
+    }
+  },
+  "predictions_sha256": "56bd2fbef80c4ec603d3aad81bba274388728f2018a623c024c24776fb558b8a"
+}

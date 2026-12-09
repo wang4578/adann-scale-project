@@ -1,0 +1,442 @@
+{
+  "provenance": {
+    "checkpoint": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+    "single": "8e95730d9400ffa33906c1885a080e83e0ad9a0ef135839e117a32062cdc3e1b",
+    "comparisons": "8c9ac42af1b83d95c754ff8468d3fa9e17aea60c242031faf11a8508bdd69bc7",
+    "recurrent": "3a69ae24b5f9ee44100b7838fbc6bafa34cc2a0068e00c0f6d5117d68767b679",
+    "student": "0df74496e2700024f5255ec99a3a3d7a1a140b99f46e4cc9e29a6d6a7a9668a2",
+    "embedding": "d2e42e23c0f74b6c06cf235b220ed8045ddc4faaf194df3ead45eee8a7518d58",
+    "state": "b2966860e5e2508ccc8a5aed4ccd5eb2182b20f1900c0863bdad3e4fd83be428",
+    "cross": "5419e9e9f57fd0fb4ce98079ca46c2eaa8c5b50dcd24b7aa89b82b409747e821",
+    "index": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365",
+    "seen": "51f1b400c609ada3ab691214119eb4f361621de228412df48e738d9e1c5e2731",
+    "code": "7286e7a26b94c6e2c417d8e813b2ab1bfced48e94178a9b1964bc89911c9ee41"
+  },
+  "trials": [
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strength": 0.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1921,
+        "hits5": 2249,
+        "top1": 81.8840579710145,
+        "top5": 95.86530264279625
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strength": 1.0,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1921,
+        "hits5": 2249,
+        "top1": 81.8840579710145,
+        "top5": 95.86530264279625
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strength": 1.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1921,
+        "hits5": 2249,
+        "top1": 81.8840579710145,
+        "top5": 95.86530264279625
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strength": 0.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1919,
+        "hits5": 2250,
+        "top1": 81.79880647911338,
+        "top5": 95.9079283887468
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strength": 1.0,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1913,
+        "hits5": 2247,
+        "top1": 81.54305200341005,
+        "top5": 95.78005115089515
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strength": 1.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1908,
+        "hits5": 2247,
+        "top1": 81.32992327365729,
+        "top5": 95.78005115089515
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "strength": 0.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1923,
+        "hits5": 2251,
+        "top1": 81.9693094629156,
+        "top5": 95.95055413469736
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "strength": 1.0,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1922,
+        "hits5": 2251,
+        "top1": 81.92668371696504,
+        "top5": 95.95055413469736
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "strength": 1.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1919,
+        "hits5": 2243,
+        "top1": 81.79880647911338,
+        "top5": 95.60954816709292
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "strength": 0.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1921,
+        "hits5": 2249,
+        "top1": 81.8840579710145,
+        "top5": 95.86530264279625
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "strength": 1.0,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1921,
+        "hits5": 2249,
+        "top1": 81.8840579710145,
+        "top5": 95.86530264279625
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "strength": 1.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1920,
+        "hits5": 2249,
+        "top1": 81.84143222506394,
+        "top5": 95.86530264279625
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "strength": 0.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1919,
+        "hits5": 2248,
+        "top1": 81.79880647911338,
+        "top5": 95.82267689684569
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "strength": 1.0,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1918,
+        "hits5": 2245,
+        "top1": 81.75618073316284,
+        "top5": 95.69479965899403
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "strength": 1.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1907,
+        "hits5": 2244,
+        "top1": 81.28729752770674,
+        "top5": 95.65217391304348
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "strength": 0.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1923,
+        "hits5": 2251,
+        "top1": 81.9693094629156,
+        "top5": 95.95055413469736
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "strength": 1.0,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1923,
+        "hits5": 2249,
+        "top1": 81.9693094629156,
+        "top5": 95.86530264279625
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "strength": 1.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1920,
+        "hits5": 2243,
+        "top1": 81.84143222506394,
+        "top5": 95.60954816709292
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "strength": 0.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1919,
+        "hits5": 2248,
+        "top1": 81.79880647911338,
+        "top5": 95.82267689684569
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "strength": 1.0,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1919,
+        "hits5": 2247,
+        "top1": 81.79880647911338,
+        "top5": 95.78005115089515
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "strength": 1.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1910,
+        "hits5": 2244,
+        "top1": 81.41517476555839,
+        "top5": 95.65217391304348
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "strength": 0.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1920,
+        "hits5": 2249,
+        "top1": 81.84143222506394,
+        "top5": 95.86530264279625
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "strength": 1.0,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1922,
+        "hits5": 2250,
+        "top1": 81.92668371696504,
+        "top5": 95.9079283887468
+      }
+    },
+    {
+      "method": "sum",
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "strength": 1.5,
+      "calibration": {
+        "n": 2346,
+        "hits1": 1911,
+        "hits5": 2244,
+        "top1": 81.45780051150895,
+        "top5": 95.65217391304348
+      }
+    }
+  ],
+  "winner": {
+    "method": "sum",
+    "weights": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "strength": 0.5,
+    "calibration": {
+      "n": 2346,
+      "hits1": 1923,
+      "hits5": 2251,
+      "top1": 81.9693094629156,
+      "top5": 95.95055413469736
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "previous_run": "D:\\adaptiveNN\\adann-scale-project\\experiments\\rgb_scale_pilot\\run-seed42-n300",
+  "selection_sha256": "d98c0510704a32a5207c0db5a8008d50973ad8318f0cb59aa19cee55c977d3f7",
+  "checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+  "steps": 2,
+  "batch_size": 16,
+  "timing_repeats": 5,
+  "methods": {
+    "fixed80": [
+      80,
+      "pad"
+    ],
+    "fixed112": [
+      112,
+      "pad"
+    ],
+    "fixed160": [
+      160,
+      "pad"
+    ],
+    "legal160": [
+      160,
+      "fallback"
+    ]
+  },
+  "preprocessing": {
+    "seq_len": 4,
+    "feature_in_chans": 384,
+    "recover_n": 5,
+    "remaining_blocks": 4,
+    "glance_input_size": 112,
+    "glance_net_depth": 12,
+    "glance_net_mlp_ratio": 4,
+    "glance_net_drop_path": 0.1,
+    "focus_patch_size": 112,
+    "focus_net_reg_size": 160,
+    "focus_net_depth": 12,
+    "focus_net_mlp_ratio": 4,
+    "focus_net_drop_path": 0.1,
+    "multi_cls_drop_path": 0.1,
+    "policy_net_hidden_chans": 128,
+    "policy_net_kernel_size": 3,
+    "num_classes": 1000
+  },
+  "boundary_policy": "Keep original actor center. fixed160 uses original grid_sample zero padding in normalized space when outside; legal160 uses112 if160 cannot fit. No center clamping.",
+  "comparison_plan": "Full600 two-step results, common first-step160-feasible subset, and offline first-step selector regret using legal candidates. No score tuning.",
+  "padding_value": "Zero in ImageNet-normalized image space, corresponding to ImageNet mean RGB; context also uses zero padding.",
+  "location_scope": "All first-step actor positions equal. Later trajectories can differ with updated state.",
+  "timing_scope": "synchronized full forward including selector, trace creation and auxiliary full-image branch; excludes image decode, H2D and CPU trace copies",
+  "device": "cuda",
+  "torch": "2.11.0+cu128",
+  "gpu_initial_load": "NVIDIA GeForce RTX 4060 Ti, 5493 MiB, 14 %",
+  "code_sha256": {
+    "adann\\evaluate_fixed_scales.py": "72c1679bcf4aa720259cb949971857c0c237da1ab85de1ed0732d6ada289a688",
+    "adann\\models\\fixed_scale.py": "5a1311ba66701773fb894e1e92a84440946b55c0fac78536a0dda73748e2b1b2",
+    "adann\\models\\rgb_scale.py": "28309bef0b3dbdead85dbb0a6ed680f5c092dac153f84e74b022313357a03372",
+    "adann\\models\\dynamic_deitS.py": "5496cb8287fb0df696967b111fd9e255cde8bec717179f2f44b8cf703771fe5b",
+    "adann\\evaluate_rgb_scale.py": "0cd7a7b45f0ba07ad3e5722c6845f82536e4a26d722afde78d655bc91f60b39c"
+  },
+  "git_commit": "4d670606744c085297557919b5ecbeb24e038d80"
+}

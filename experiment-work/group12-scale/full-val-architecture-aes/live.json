@@ -1,0 +1,45 @@
+{
+  "gpu": "NVIDIA RTX A4500",
+  "observation_count": 4,
+  "original_heads_and_actions_exact": true,
+  "checks": {
+    "gate_constant": {
+      "images": 192,
+      "top1_disagreements": 0,
+      "max_abs_score_delta": 0.0
+    },
+    "gate_gated": {
+      "images": 192,
+      "top1_disagreements": 0,
+      "max_abs_score_delta": 0.0
+    },
+    "memory_pooled": {
+      "images": 192,
+      "top1_disagreements": 0,
+      "max_abs_score_delta": 0.0
+    },
+    "memory_no_position": {
+      "images": 192,
+      "top1_disagreements": 0,
+      "max_abs_score_delta": 0.0
+    },
+    "memory_spatial": {
+      "images": 192,
+      "top1_disagreements": 0,
+      "max_abs_score_delta": 0.0
+    },
+    "student_hard": {
+      "images": 192,
+      "top1_disagreements": 0,
+      "max_abs_score_delta": 1.9073486328125e-06
+    },
+    "student_distilled": {
+      "images": 192,
+      "top1_disagreements": 0,
+      "max_abs_score_delta": 1.9073486328125e-06
+    }
+  },
+  "gate_sha256": "c0c05dc5fa34d41b0afbf3e5fe18abcc99fae0efe28df57253a14882bdbb4465",
+  "memory_sha256": "6a2fcc4854207af6648f8cf8c8ccaa5ef989e8eb814f27721b4e80413488fc09",
+  "student_sha256": "0df74496e2700024f5255ec99a3a3d7a1a140b99f46e4cc9e29a6d6a7a9668a2"
+}

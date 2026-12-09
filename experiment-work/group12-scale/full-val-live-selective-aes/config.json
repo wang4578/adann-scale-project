@@ -1,0 +1,16 @@
+{
+  "n": 50000,
+  "index_sha256": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365",
+  "checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+  "frozen_sha256": "7f3a56a948c535ccfd1be82a1381ed8c13e9d79f805edf66b8d6d20999ca44bc",
+  "comparisons_sha256": "2e8e02cdaaca08fc254202ad36dee9516b1a4ad8dcdfcd85d73e838334960dea",
+  "policy": "25_gain",
+  "batch_size": 64,
+  "shard_size": 1024,
+  "torch": "2.11.0+cu128",
+  "gpu": [
+    "NVIDIA RTX A4500",
+    "NVIDIA RTX A4500"
+  ],
+  "code_sha256": "e97873a7276299690ae1101bf6024ce1f5daf050eb0380b127da121b73152232"
+}

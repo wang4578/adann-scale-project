@@ -1,0 +1,22 @@
+{
+  "heads": [
+    "glance",
+    "focus1",
+    "focus2",
+    "focus3",
+    "focus4",
+    "global160"
+  ],
+  "dataset_index_sha256": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365",
+  "checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+  "torch": "2.11.0+cu128",
+  "flip": false,
+  "gpu_names": [
+    "NVIDIA RTX A4500",
+    "NVIDIA RTX A4500"
+  ],
+  "visible_devices": "GPU-f3bb7da9-035c-6ab8-8233-47621175ef5e,GPU-6ceec4ee-73cb-a2c7-242b-704838875b15",
+  "batch_size": 64,
+  "shard_size": 1024,
+  "n": 50000
+}

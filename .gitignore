@@ -1,0 +1,11 @@
+/.venv/
+/official/
+/full-validation-data/
+/data/
+/runs/
+/AdaptiveNN_ckpt.pth
+/validation.parquet
+__pycache__/
+/experiment-work/group12-scale/scale-data/
+/experiment-work/group12-scale/ILSVRC2012_img_val.tar*
+/experiment-work/group12-scale/AdaptiveNN_ckpt.pth*

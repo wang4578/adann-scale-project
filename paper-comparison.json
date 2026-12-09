@@ -1,0 +1,54 @@
+{
+  "source": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs42256-025-01130-7/MediaObjects/42256_2025_1130_MOESM1_ESM.pdf",
+  "table": 10,
+  "pdf_page": 45,
+  "printed_page": 44,
+  "trial_identity_confirmed": false,
+  "stages": [
+    {
+      "stage": "glance",
+      "local_top1": 73.958,
+      "paper_first_trial": 74.0,
+      "paper_five_trial_mean": 74.2,
+      "paper_reported_plus_minus": 0.22,
+      "difference_from_reported_mean_pp": -0.242,
+      "matches_first_trial_at_paper_precision": true
+    },
+    {
+      "stage": "focus_1",
+      "local_top1": 79.542,
+      "paper_first_trial": 79.5,
+      "paper_five_trial_mean": 79.6,
+      "paper_reported_plus_minus": 0.06,
+      "difference_from_reported_mean_pp": -0.058,
+      "matches_first_trial_at_paper_precision": true
+    },
+    {
+      "stage": "focus_2",
+      "local_top1": 81.136,
+      "paper_first_trial": 81.1,
+      "paper_five_trial_mean": 81.0,
+      "paper_reported_plus_minus": 0.06,
+      "difference_from_reported_mean_pp": 0.136,
+      "matches_first_trial_at_paper_precision": true
+    },
+    {
+      "stage": "focus_3",
+      "local_top1": 81.85,
+      "paper_first_trial": 81.9,
+      "paper_five_trial_mean": 81.8,
+      "paper_reported_plus_minus": 0.05,
+      "difference_from_reported_mean_pp": 0.05,
+      "matches_first_trial_at_paper_precision": true
+    },
+    {
+      "stage": "focus_4",
+      "local_top1": 82.296,
+      "paper_first_trial": 82.3,
+      "paper_five_trial_mean": 82.2,
+      "paper_reported_plus_minus": 0.12,
+      "difference_from_reported_mean_pp": 0.096,
+      "matches_first_trial_at_paper_precision": true
+    }
+  ]
+}

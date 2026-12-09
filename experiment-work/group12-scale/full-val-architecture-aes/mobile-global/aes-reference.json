@@ -1,0 +1,143 @@
+{
+  "provenance": "Same ordered ImageNet labels, different GPU evaluation. Use the same-device baseline for primary comparisons.",
+  "comparisons": {
+    "previous_fusion": {
+      "all": {
+        "top1": {
+          "n": 50000,
+          "corrected": 1328,
+          "regressed": 762,
+          "delta_pp": 1.1320000000000001,
+          "ci95_pp": [
+            0.944,
+            1.314
+          ]
+        },
+        "top5": {
+          "n": 50000,
+          "corrected": 576,
+          "regressed": 228,
+          "delta_pp": 0.696,
+          "ci95_pp": [
+            0.58195,
+            0.822
+          ]
+        }
+      },
+      "unseen": {
+        "top1": {
+          "n": 42209,
+          "corrected": 1072,
+          "regressed": 646,
+          "delta_pp": 1.0092634272311594,
+          "ci95_pp": [
+            0.8064678109875681,
+            1.2051215070171952
+          ]
+        },
+        "top5": {
+          "n": 42209,
+          "corrected": 458,
+          "regressed": 182,
+          "delta_pp": 0.6538889810230045,
+          "ci95_pp": [
+            0.5334347706140329,
+            0.7840017999926031
+          ]
+        }
+      }
+    },
+    "original_focus4": {
+      "all": {
+        "top1": {
+          "n": 50000,
+          "corrected": 1487,
+          "regressed": 819,
+          "delta_pp": 1.336,
+          "ci95_pp": [
+            1.138,
+            1.5280500000000001
+          ]
+        },
+        "top5": {
+          "n": 50000,
+          "corrected": 646,
+          "regressed": 237,
+          "delta_pp": 0.818,
+          "ci95_pp": [
+            0.696,
+            0.9440500000000002
+          ]
+        }
+      },
+      "unseen": {
+        "top1": {
+          "n": 42209,
+          "corrected": 1224,
+          "regressed": 691,
+          "delta_pp": 1.2627638655263096,
+          "ci95_pp": [
+            1.053618565903687,
+            1.4711890616679884
+          ]
+        },
+        "top5": {
+          "n": 42209,
+          "corrected": 522,
+          "regressed": 187,
+          "delta_pp": 0.7936695965315455,
+          "ci95_pp": [
+            0.6710457833826898,
+            0.9219882407721471
+          ]
+        }
+      }
+    },
+    "wide16_hybrid_0.2": {
+      "all": {
+        "top1": {
+          "n": 50000,
+          "corrected": 1179,
+          "regressed": 875,
+          "delta_pp": 0.608,
+          "ci95_pp": [
+            0.432,
+            0.7840500000000002
+          ]
+        },
+        "top5": {
+          "n": 50000,
+          "corrected": 420,
+          "regressed": 289,
+          "delta_pp": 0.262,
+          "ci95_pp": [
+            0.158,
+            0.37
+          ]
+        }
+      },
+      "unseen": {
+        "top1": {
+          "n": 42209,
+          "corrected": 946,
+          "regressed": 741,
+          "delta_pp": 0.48567840981781135,
+          "ci95_pp": [
+            0.29936689661412935,
+            0.6693220021046153
+          ]
+        },
+        "top5": {
+          "n": 42209,
+          "corrected": 335,
+          "regressed": 237,
+          "delta_pp": 0.23217797152266106,
+          "ci95_pp": [
+            0.11879369908882767,
+            0.34948607657210756
+          ]
+        }
+      }
+    }
+  }
+}

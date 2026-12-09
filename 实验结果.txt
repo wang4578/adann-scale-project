@@ -1,0 +1,48 @@
+﻿AdaptiveNN 官方预训练模型 baseline 实测
+
+数据：3000 张 ImageNet 验证图，1000 类，每类 3 张。
+来源：公开的第三方 ImageNet 验证子集，并非完整 50000 张官方验证集。
+任务：保持 1000 类输出，未训练或微调模型，未改变观察窗口或选点策略。
+输入：288×288；粗看与局部编码器输入均为 112×112；中心裁剪比例 0.925。
+权重构造保留 4 次局部观察的全部参数，按前两次输出评估课程方案 baseline。
+官方评估默认 4 次局部观察，本次同时保留第 3、4 次结果作为参照。
+
+glance: Top-1 74.70%，Top-5 91.27%，Top-1 的 Wilson 95% 区间 [73.11%, 76.22%]。
+focus_1: Top-1 80.33%，Top-5 94.57%，Top-1 的 Wilson 95% 区间 [78.87%, 81.72%]。
+focus_2: Top-1 82.17%，Top-5 95.23%，Top-1 的 Wilson 95% 区间 [80.76%, 83.50%]。
+focus_3: Top-1 82.57%，Top-5 95.93%，Top-1 的 Wilson 95% 区间 [81.17%, 83.88%]。
+focus_4: Top-1 83.13%，Top-5 95.90%，Top-1 的 Wilson 95% 区间 [81.75%, 84.43%]。
+
+两次局部观察相对粗看提升 7.47 个百分点。
+纠正 291 张，新增错误 67 张。
+
+设备：cpu，CPU；PyTorch 2.11.0+cpu；评估批量 16。
+完整 4 次局部观察前向平均耗时：63.76 ms/张，按批量摊销，不含图像解码与预处理。
+2 次局部观察的重复计时：批量 4，批次耗时中位数 139.17 ms，摊销 34.79 ms/张。
+4 次局部观察的重复计时：批量 4，批次耗时中位数 225.56 ms，摊销 56.39 ms/张。
+设备：cuda，NVIDIA GeForce RTX 4060 Ti；PyTorch 2.11.0+cu128；评估批量 16。
+完整 4 次局部观察前向平均耗时：4.00 ms/张，按批量摊销，不含图像解码与预处理。
+2 次局部观察的重复计时：批量 4，批次耗时中位数 40.18 ms，摊销 10.04 ms/张。
+4 次局部观察的重复计时：批量 4，批次耗时中位数 64.90 ms，摊销 16.23 ms/张。
+本进程峰值显存分配：406.8 MiB，包含 4 次局部观察评估；不含其他应用占用。
+
+耗时限制：原版 forward 会额外计算整图 focus 辅助分支。本次完整保留该行为，耗时包含这个额外分支，不能当成精简推理部署的延迟。
+子集限制：结果是公开 3000 张子集的初步验证，不等同于完整 ImageNet 论文指标；第三方子集抽样方式未充分说明。
+结论范围：这次验证的是原固定窗口模型能否运行，以及增加观察的实际收益，尚未验证多尺度方案是否更好。
+案例图：红框为第 1 次局部观察，蓝框为第 2 次；包含纠错、退化、持续错误和持续正确案例。
+
+复现信息
+{
+  "paper": "Emulating Human-like Adaptive Vision for Efficient and Flexible Machine Visual Perception",
+  "official_repository": "https://github.com/LeapLabTHU/AdaptiveNN",
+  "official_commit": "020bf8d33271d7b02e2e63829e4b13d987868b89",
+  "weights_url": "https://drive.google.com/file/d/1OIPZyTozJatdd40VZKaJHsw0ShaujQ0Y/view",
+  "dataset_repository": "https://huggingface.co/datasets/Multimodal-Fatima/Imagenet1k_sample_validation",
+  "dataset_revision": "4fdd6d26a7b3f2466aa7e12dd9de3bfa4dd69a82",
+  "dataset_file": "data/validation-00000-of-00001-a9e96f2abd5573d5.parquet",
+  "dataset_rows": 3000,
+  "source_document": "D:/adaptiveNN/AdaptiveNN_多尺度扫视课程项目方案.docx"
+}
+checkpoint sha256: b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316
+
+原始运行目录：C:\Users\程思锦\AppData\Local\Temp\adaptiveNN-baseline

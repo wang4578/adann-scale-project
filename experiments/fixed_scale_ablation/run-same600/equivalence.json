@@ -1,0 +1,5 @@
+{
+  "strict_load": "<All keys matched successfully>",
+  "state_dict_keys_equal": true,
+  "original_fixed112_logits_and_actions_bitwise_equal": true
+}

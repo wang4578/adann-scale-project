@@ -1,0 +1,12 @@
+{
+  "n": 762,
+  "small": 259,
+  "large": 503,
+  "sha256": "cfca5507f16507658af334b593715babe87ba3820f1b028d29d9fda77010bf90",
+  "checked": [
+    "sample ids",
+    "Top-1",
+    "Top-5",
+    "paired confidence intervals"
+  ]
+}

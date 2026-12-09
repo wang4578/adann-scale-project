@@ -1,0 +1,11 @@
+/results-*/predictions.* -diff
+/results-full-imagenet/shard-*.json -diff
+/experiments/**/predictions-*.json -diff
+/experiment-work/group12-scale/**/*.csv -diff
+/experiment-work/group12-scale/**/*.jsonl -diff
+
+/experiments/**/selection.json -diff
+/experiment-work/group12-scale/architecture-training-pool/*.json -diff
+/experiment-work/group12-scale/full-val-*/frozen.json -diff
+/experiment-work/group12-scale/**/full_seen.txt -diff
+/experiment-work/group12-scale/validation_synset_labels.txt -diff

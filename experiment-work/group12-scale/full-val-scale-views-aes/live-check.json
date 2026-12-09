@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "wide12_hybrid_0.5": {
+      "images": 192,
+      "top1_disagreements": 0,
+      "max_abs_score_delta": 3.814697265625e-06
+    },
+    "wide16_hybrid_0.2": {
+      "images": 192,
+      "top1_disagreements": 0,
+      "max_abs_score_delta": 1.9073486328125e-06
+    }
+  },
+  "gpu": "NVIDIA RTX A4500",
+  "frozen_sha256": "3b806a5039263dc9ee2467792956d982e9d2f9a460e8e36324a6539dd81e9070"
+}

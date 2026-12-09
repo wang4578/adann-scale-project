@@ -1,0 +1,15 @@
+{
+  "trained_images": 2065,
+  "stage_contexts": 8260,
+  "legal_action_targets": 12064,
+  "epochs": 24,
+  "parameters": 4547,
+  "feature_dim": 30,
+  "actions": [
+    96,
+    128,
+    160
+  ],
+  "weights_sha256": "5a333ecf044ae02c528651a97d9f6ec87b3c867070ffeeddb57d39ca40289b1b",
+  "training_source": "evaluate_window_selector_mlp.py"
+}

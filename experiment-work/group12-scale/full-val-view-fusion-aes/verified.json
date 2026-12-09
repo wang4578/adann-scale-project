@@ -1,0 +1,52 @@
+{
+  "images": 50000,
+  "verified_previous_ranks_exact": {
+    "original_focus4": "baseline4",
+    "previous_fusion": "4_with_global_confidence_gate"
+  },
+  "group_counts": {
+    "all": 50000,
+    "fit": 5445,
+    "calibration": 2346,
+    "unseen": 42209,
+    "previously_used": 7791,
+    "project_small": 1106,
+    "project_large": 2559
+  },
+  "verified_confidence_intervals": true,
+  "winners": {
+    "single4": "single4_4_hybrid_0.2",
+    "dual4": "dual4_13_hybrid_0.5",
+    "dual6": "dual6_33_terminal_mean",
+    "dual8": "dual8_44_probabilities"
+  },
+  "live_check": {
+    "prefix_heads_exact": true,
+    "checks": {
+      "single4_4_hybrid_0.2": {
+        "images": 192,
+        "top1_disagreements": 0,
+        "max_abs_score_delta": 1.9073486328125e-06
+      },
+      "dual4_13_hybrid_0.5": {
+        "images": 192,
+        "top1_disagreements": 0,
+        "max_abs_score_delta": 2.86102294921875e-06
+      },
+      "dual6_33_terminal_mean": {
+        "images": 192,
+        "top1_disagreements": 0,
+        "max_abs_score_delta": 0
+      },
+      "dual8_44_probabilities": {
+        "images": 192,
+        "top1_disagreements": 0,
+        "max_abs_score_delta": 3.5762786865234375e-07
+      }
+    },
+    "gpu": "NVIDIA RTX A4500",
+    "frozen_sha256": "80b6406bdba83f02b595048d693fd3bfe6371ae891210d50a774856a20c52d72"
+  },
+  "frozen_sha256": "80b6406bdba83f02b595048d693fd3bfe6371ae891210d50a774856a20c52d72",
+  "predictions_sha256": "2e8e02cdaaca08fc254202ad36dee9516b1a4ad8dcdfcd85d73e838334960dea"
+}

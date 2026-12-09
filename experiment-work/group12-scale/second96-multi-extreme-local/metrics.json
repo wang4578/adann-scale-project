@@ -1,0 +1,58 @@
+{
+  "checkpoint_sha256": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "device": "cuda:0",
+  "cohort": "multi-extreme",
+  "small_ratio": "[0, 0.05]",
+  "large_ratio": "[0.90, 1]",
+  "fixations": 2,
+  "scores": {
+    "overall": {
+      "n": 429,
+      "fixed112_correct": 299,
+      "second96_correct": 299
+    },
+    "small": {
+      "n": 211,
+      "fixed112_correct": 122,
+      "second96_correct": 122
+    },
+    "large": {
+      "n": 218,
+      "fixed112_correct": 177,
+      "second96_correct": 177
+    }
+  },
+  "paired_vs_fixed112": {
+    "overall": {
+      "n": 429,
+      "corrected": 6,
+      "regressed": 6,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        -1.583710407239819,
+        1.5945330296127562
+      ]
+    },
+    "small": {
+      "n": 211,
+      "corrected": 4,
+      "regressed": 4,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        -2.6881720430107525,
+        2.666844919786097
+      ]
+    },
+    "large": {
+      "n": 218,
+      "corrected": 2,
+      "regressed": 2,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        -1.8691588785046729,
+        1.8183893731838945
+      ]
+    }
+  }
+}

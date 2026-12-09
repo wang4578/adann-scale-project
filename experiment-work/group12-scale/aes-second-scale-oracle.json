@@ -1,0 +1,23 @@
+{
+  "overall": {
+    "n": 762,
+    "fixed112_correct": 597,
+    "oracle_correct": 622,
+    "rescuable": 25,
+    "all_fail": 140
+  },
+  "small": {
+    "n": 259,
+    "fixed112_correct": 187,
+    "oracle_correct": 197,
+    "rescuable": 10,
+    "all_fail": 62
+  },
+  "large": {
+    "n": 503,
+    "fixed112_correct": 410,
+    "oracle_correct": 425,
+    "rescuable": 15,
+    "all_fail": 78
+  }
+}

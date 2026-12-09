@@ -399,7 +399,9 @@ class dynamic_deitS(nn.Module):
                     ).permute(0, 2, 1)
 
         
-                updated_features = relative_position_weight @ local_features + updated_features
+                delta = relative_position_weight @ local_features
+                updated_features = self.update_observation(updated_features, delta, local_features,
+                                                           reuse_feat_grid, focus_step_index)
 
 
             x = self.policy_net_norm[focus_step_index + 1](
@@ -412,6 +414,9 @@ class dynamic_deitS(nn.Module):
             expected_outputs['x_focus'].append(x)
 
         return expected_outputs
+
+    def update_observation(self, state, delta, local_tokens, crop_grid, step):
+        return delta + state
     
 
     def get_reuse_faet(self, input_faet, reuse_feat_grid, focus_step_index):

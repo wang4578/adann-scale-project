@@ -1,0 +1,61 @@
+3665 ImageNet images validated
+Official checkpoint validated
+CUDA sanity [('NVIDIA RTX A4500', 14), ('NVIDIA RTX A4500', 14)]
+Customized timm !!!!
+SPLITS {'calibration': 767, 'fit': 2065, 'test': 762, 'prior_pilot': 71}
+Configs of glance_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+Configs of focus_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+multi_cls_drop_path: 0.1
+Configs of glance_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+Configs of focus_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+multi_cls_drop_path: 0.1
+original_input_size: 288
+reg_input_size 160
+original_input_size: 288
+reg_input_size 160
+Configs of glance_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+Configs of focus_net:
+{'num_classes': 1000, 'depth': 12, 'mlp_ratio': 4, 'drop_path_rate': 0.1, 'img_size': 112}
+multi_cls_drop_path: 0.1
+original_input_size: 288
+reg_input_size 160
+INFERENCE_COMPLETE fixed112
+INFERENCE_COMPLETE first80
+INFERENCE_COMPLETE first160_if_fits
+INFERENCE_COMPLETE rgb_original
+SELECTOR_FROZEN {'penalty': 0.1, 'threshold': 0.04, 'calibration_macro_top1': 0.7848399246704332, 'calibration_changed': 58}
+INFERENCE_COMPLETE second80
+INFERENCE_COMPLETE second160_if_fits
+SELECTOR_FROZEN learned_rgb_after_first {'penalty': 1.0, 'threshold': 0.02, 'calibration_macro_top1': 0.788135593220339, 'calibration_changed': 35}
+MIX_FROZEN fixed112_logit_mix {'source': 'fixed112', 'weights': (0.2, 0.0, 0.8), 'calibration_macro_top1': 0.786487758945386}
+MIX_FROZEN calibrated_scale_logit_mix {'source': 'learned_rgb_after_first', 'weights': (0.2, 0.0, 0.8), 'calibration_macro_top1': 0.789783427495292}
+MIX_FROZEN adaptive_stage_logit_mix second160_if_fits 0.7860169491525424
+MIX_FROZEN local_global_logit_mix {'source': 'second160_if_fits', 'global_weight': 0.1, 'calibration_macro_top1': 0.7970809792843692}
+/home/zli1/adaptiveNN-scale/adann/models/dynamic_deitS.py:374: UserWarning: std_mean(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /pytorch/aten/src/ATen/native/ReduceOps.cpp:1858.)
+  pos_std, pos_mean = torch.std_mean(actions[:, 0:2], dim=0)
+MIX_FROZEN selective_second_scale_fusion {'alternate': 'second160_if_fits', 'threshold': 0.55, 'alternate_weight': 0.75, 'calibration_share': 0.028683181225554105, 'calibration_macro_top1': 0.7879001883239172}
+MIX_FROZEN dual_second_scale_fusion {'alternate': 'second160_if_fits', 'threshold': 1.01, 'alternate_weight': 0.75, 'calibration_share': 0.1303780964797914, 'calibration_macro_top1': 0.7879001883239172}
+INFERENCE_COMPLETE fine_second64
+INFERENCE_COMPLETE fine_second72
+INFERENCE_COMPLETE fine_second80
+INFERENCE_COMPLETE fine_second88
+INFERENCE_COMPLETE fine_second96
+INFERENCE_COMPLETE fine_second104
+INFERENCE_COMPLETE fine_second120
+INFERENCE_COMPLETE fine_second128
+INFERENCE_COMPLETE fine_second144
+INFERENCE_COMPLETE fine_second160
+Traceback (most recent call last):
+  File "/home/zli1/adaptiveNN-scale/adann/evaluate_learned_scale.py", line 648, in <module>
+    main()
+  File "/home/zli1/adaptiveNN-scale/adann/evaluate_learned_scale.py", line 598, in main
+    add_fine_scale_runs(model, batches, labels, device, groups, splits, runs, args.out)
+  File "/home/zli1/adaptiveNN-scale/adann/evaluate_learned_scale.py", line 476, in add_fine_scale_runs
+    assert np.array_equal(runs[FINE_POLICY]["sides"][:, 1], np.asarray(FINE_SIDES)[action])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,99 @@
+{
+  "chosen": {
+    "source": "second160_if_fits",
+    "global_weight": 0.1,
+    "calibration_macro_top1": 0.792843691148776
+  },
+  "grid_calibration_only": [
+    {
+      "source": "fixed112",
+      "global_weight": 0.1,
+      "calibration_macro_top1": 0.786723163841808
+    },
+    {
+      "source": "fixed112",
+      "global_weight": 0.2,
+      "calibration_macro_top1": 0.7815442561205272
+    },
+    {
+      "source": "fixed112",
+      "global_weight": 0.3,
+      "calibration_macro_top1": 0.7822504708097928
+    },
+    {
+      "source": "fixed112",
+      "global_weight": 0.4,
+      "calibration_macro_top1": 0.785075329566855
+    },
+    {
+      "source": "fixed112",
+      "global_weight": 0.5,
+      "calibration_macro_top1": 0.7893126177024482
+    },
+    {
+      "source": "fixed112",
+      "global_weight": 0.6,
+      "calibration_macro_top1": 0.7853107344632768
+    },
+    {
+      "source": "second80",
+      "global_weight": 0.1,
+      "calibration_macro_top1": 0.7857815442561205
+    },
+    {
+      "source": "second80",
+      "global_weight": 0.2,
+      "calibration_macro_top1": 0.7886064030131827
+    },
+    {
+      "source": "second80",
+      "global_weight": 0.3,
+      "calibration_macro_top1": 0.792608286252354
+    },
+    {
+      "source": "second80",
+      "global_weight": 0.4,
+      "calibration_macro_top1": 0.7893126177024482
+    },
+    {
+      "source": "second80",
+      "global_weight": 0.5,
+      "calibration_macro_top1": 0.7893126177024482
+    },
+    {
+      "source": "second80",
+      "global_weight": 0.6,
+      "calibration_macro_top1": 0.7902542372881356
+    },
+    {
+      "source": "second160_if_fits",
+      "global_weight": 0.1,
+      "calibration_macro_top1": 0.792843691148776
+    },
+    {
+      "source": "second160_if_fits",
+      "global_weight": 0.2,
+      "calibration_macro_top1": 0.7857815442561205
+    },
+    {
+      "source": "second160_if_fits",
+      "global_weight": 0.3,
+      "calibration_macro_top1": 0.786487758945386
+    },
+    {
+      "source": "second160_if_fits",
+      "global_weight": 0.4,
+      "calibration_macro_top1": 0.7871939736346516
+    },
+    {
+      "source": "second160_if_fits",
+      "global_weight": 0.5,
+      "calibration_macro_top1": 0.7914312617702448
+    },
+    {
+      "source": "second160_if_fits",
+      "global_weight": 0.6,
+      "calibration_macro_top1": 0.7874293785310735
+    }
+  ]
+}

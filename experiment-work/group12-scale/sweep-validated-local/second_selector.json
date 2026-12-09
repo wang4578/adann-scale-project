@@ -1,0 +1,235 @@
+{
+  "model": {
+    "penalty": 1.0,
+    "threshold": 0.0,
+    "calibration_macro_top1": 0.7857815442561205,
+    "calibration_changed": 153
+  },
+  "grid_calibration_only": [
+    {
+      "penalty": 0.01,
+      "threshold": 0.0,
+      "calibration_macro_top1": 0.7848399246704332,
+      "calibration_changed": 283
+    },
+    {
+      "penalty": 0.01,
+      "threshold": 0.01,
+      "calibration_macro_top1": 0.7838983050847458,
+      "calibration_changed": 120
+    },
+    {
+      "penalty": 0.01,
+      "threshold": 0.02,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 52
+    },
+    {
+      "penalty": 0.01,
+      "threshold": 0.04,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 22
+    },
+    {
+      "penalty": 0.01,
+      "threshold": 0.08,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 11
+    },
+    {
+      "penalty": 0.01,
+      "threshold": 0.16,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 3
+    },
+    {
+      "penalty": 0.01,
+      "threshold": 1.0,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 0
+    },
+    {
+      "penalty": 0.1,
+      "threshold": 0.0,
+      "calibration_macro_top1": 0.7857815442561205,
+      "calibration_changed": 269
+    },
+    {
+      "penalty": 0.1,
+      "threshold": 0.01,
+      "calibration_macro_top1": 0.7838983050847458,
+      "calibration_changed": 89
+    },
+    {
+      "penalty": 0.1,
+      "threshold": 0.02,
+      "calibration_macro_top1": 0.7838983050847458,
+      "calibration_changed": 38
+    },
+    {
+      "penalty": 0.1,
+      "threshold": 0.04,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 19
+    },
+    {
+      "penalty": 0.1,
+      "threshold": 0.08,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 6
+    },
+    {
+      "penalty": 0.1,
+      "threshold": 0.16,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 1
+    },
+    {
+      "penalty": 0.1,
+      "threshold": 1.0,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 0
+    },
+    {
+      "penalty": 1.0,
+      "threshold": 0.0,
+      "calibration_macro_top1": 0.7857815442561205,
+      "calibration_changed": 153
+    },
+    {
+      "penalty": 1.0,
+      "threshold": 0.01,
+      "calibration_macro_top1": 0.7838983050847458,
+      "calibration_changed": 48
+    },
+    {
+      "penalty": 1.0,
+      "threshold": 0.02,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 29
+    },
+    {
+      "penalty": 1.0,
+      "threshold": 0.04,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 9
+    },
+    {
+      "penalty": 1.0,
+      "threshold": 0.08,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 1
+    },
+    {
+      "penalty": 1.0,
+      "threshold": 0.16,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 0
+    },
+    {
+      "penalty": 1.0,
+      "threshold": 1.0,
+      "calibration_macro_top1": 0.7817796610169492,
+      "calibration_changed": 0
+    }
+  ],
+  "mean": [
+    0.07227932661771774,
+    0.06724893301725388,
+    0.07310263067483902,
+    0.16772237420082092,
+    0.14996345341205597,
+    0.1850324273109436,
+    0.02026643231511116,
+    0.02102864906191826,
+    0.02001451887190342,
+    0.24537836015224457,
+    0.22746706008911133,
+    0.7036846280097961,
+    0.06612725555896759,
+    1.9382201433181763
+  ],
+  "scale": [
+    0.05723913013935089,
+    0.05472130700945854,
+    0.05639265477657318,
+    0.07282575964927673,
+    0.07531796395778656,
+    0.07021220773458481,
+    0.009281938895583153,
+    0.010178281925618649,
+    0.008738478645682335,
+    0.09991463273763657,
+    0.10894707590341568,
+    0.21717146039009094,
+    0.08651309460401535,
+    0.9391834735870361
+  ],
+  "weights": [
+    [
+      4.174645987266655e-05,
+      0.009804933827506489
+    ],
+    [
+      0.0005368339714293853,
+      -0.0006769341297759614
+    ],
+    [
+      0.0017264660014005768,
+      0.003824585493534691
+    ],
+    [
+      0.0002414742708321546,
+      0.005918125436406623
+    ],
+    [
+      0.002803486367580399,
+      0.012070918679810872
+    ],
+    [
+      -0.0004342452939346711,
+      -0.0017145301343347956
+    ],
+    [
+      -0.001674133121633035,
+      -0.004224181520909085
+    ],
+    [
+      -0.00045104358588034086,
+      -0.00616941574936719
+    ],
+    [
+      -0.0015202250669829676,
+      -0.004458773914664528
+    ],
+    [
+      0.0016794329274904124,
+      0.003487746238630668
+    ],
+    [
+      0.0009495062682942537,
+      0.0009368151445280535
+    ],
+    [
+      0.005259184286687222,
+      -0.00016965413197383373
+    ],
+    [
+      -0.007794076433606796,
+      0.00821198454399162
+    ],
+    [
+      -0.001741615507370842,
+      -0.0028340568075154037
+    ],
+    [
+      -0.013751873416648725,
+      0.015513608764485317
+    ]
+  ],
+  "sides": [
+    112,
+    80,
+    160
+  ]
+}

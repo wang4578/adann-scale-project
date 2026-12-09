@@ -1,0 +1,607 @@
+{
+  "seed": 42,
+  "classes": [
+    85,
+    472,
+    683,
+    786
+  ],
+  "available_common_classes": 758,
+  "small_definition": "0 < largest_box_area_ratio_288 <= 0.10",
+  "large_definition": "largest_box_area_ratio_288 >= 0.40",
+  "sampling": "same randomly sampled classes, one filename-sorted random image per class per group, then shuffle",
+  "rows": [
+    {
+      "filename": "ILSVRC2012_val_00044509.JPEG",
+      "validation_id": 44509,
+      "wnid": "n03838899",
+      "class_index": 683,
+      "annotation_size": [
+        500,
+        333
+      ],
+      "boxes": [
+        {
+          "wnid": "n03838899",
+          "raw_xml_xyxy": [
+            208,
+            97,
+            264,
+            202
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n03838899",
+          "raw_xml_xyxy": [
+            137,
+            99,
+            153,
+            203
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n03838899",
+          "raw_xml_xyxy": [
+            272,
+            59,
+            302,
+            115
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n03838899",
+          "raw_xml_xyxy": [
+            372,
+            34,
+            398,
+            311
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n03838899",
+          "raw_xml_xyxy": [
+            165,
+            95,
+            210,
+            147
+          ],
+          "truncated": 0,
+          "difficult": 0
+        }
+      ],
+      "largest_box_area_ratio_original": 0.043255255255255254,
+      "relative_path": "val/n03838899/ILSVRC2012_val_00044509.JPEG",
+      "sha256": "2728ecf5991817b9d8b2740cf3e66ee82d900a95360adc253e0f7e8b105997cd",
+      "image_size": [
+        500,
+        333
+      ],
+      "boxes_xyxy_288_clipped": [
+        [
+          104.856,
+          78.59159159159158,
+          157.048,
+          176.65465465465465
+        ],
+        [
+          38.68400000000001,
+          80.45945945945947,
+          53.596000000000004,
+          177.5885885885886
+        ],
+        [
+          164.50400000000002,
+          43.1021021021021,
+          192.464,
+          95.4024024024024
+        ],
+        [
+          257.704,
+          19.753753753753756,
+          281.93600000000004,
+          278.45345345345345
+        ],
+        [
+          64.78,
+          76.72372372372372,
+          106.72,
+          125.28828828828827
+        ]
+      ],
+      "largest_box_area_ratio_288": 0.07557883780771521,
+      "group": "small"
+    },
+    {
+      "filename": "ILSVRC2012_val_00045234.JPEG",
+      "validation_id": 45234,
+      "wnid": "n01806567",
+      "class_index": 85,
+      "annotation_size": [
+        500,
+        375
+      ],
+      "boxes": [
+        {
+          "wnid": "n01806567",
+          "raw_xml_xyxy": [
+            255,
+            156,
+            323,
+            243
+          ],
+          "truncated": 0,
+          "difficult": 0
+        }
+      ],
+      "largest_box_area_ratio_original": 0.031552,
+      "relative_path": "val/n01806567/ILSVRC2012_val_00045234.JPEG",
+      "sha256": "d25b0dbcf25aba56be52209d6b6c0261722f16b5c788a11f7132537085aa05a9",
+      "image_size": [
+        500,
+        375
+      ],
+      "boxes_xyxy_288_clipped": [
+        [
+          148.14000000000001,
+          117.376,
+          204.44400000000002,
+          189.52800000000002
+        ]
+      ],
+      "largest_box_area_ratio_288": 0.04897818055555557,
+      "group": "small"
+    },
+    {
+      "filename": "ILSVRC2012_val_00001677.JPEG",
+      "validation_id": 1677,
+      "wnid": "n02951358",
+      "class_index": 472,
+      "annotation_size": [
+        500,
+        375
+      ],
+      "boxes": [
+        {
+          "wnid": "n02951358",
+          "raw_xml_xyxy": [
+            0,
+            229,
+            49,
+            269
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n02951358",
+          "raw_xml_xyxy": [
+            471,
+            223,
+            489,
+            232
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n02951358",
+          "raw_xml_xyxy": [
+            77,
+            219,
+            271,
+            263
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n02951358",
+          "raw_xml_xyxy": [
+            262,
+            211,
+            409,
+            248
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n02951358",
+          "raw_xml_xyxy": [
+            0,
+            217,
+            125,
+            260
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n02951358",
+          "raw_xml_xyxy": [
+            97,
+            230,
+            233,
+            272
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n02951358",
+          "raw_xml_xyxy": [
+            21,
+            224,
+            119,
+            260
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n02951358",
+          "raw_xml_xyxy": [
+            333,
+            231,
+            409,
+            251
+          ],
+          "truncated": 0,
+          "difficult": 0
+        }
+      ],
+      "largest_box_area_ratio_original": 0.045525333333333334,
+      "relative_path": "val/n02951358/ILSVRC2012_val_00001677.JPEG",
+      "sha256": "a9f602d8efc4acc2e6aee65a75ea45d321a683b7fe1f0004d3adf00a819e5061",
+      "image_size": [
+        500,
+        375
+      ],
+      "boxes_xyxy_288_clipped": [
+        [
+          0.0,
+          177.91733333333335,
+          0.0,
+          211.0906666666667
+        ],
+        [
+          288.0,
+          172.94133333333335,
+          288.0,
+          180.40533333333335
+        ],
+        [
+          0.7560000000000002,
+          169.624,
+          161.388,
+          206.11466666666666
+        ],
+        [
+          153.936,
+          162.98933333333332,
+          275.652,
+          193.67466666666667
+        ],
+        [
+          0.0,
+          167.96533333333332,
+          40.5,
+          203.62666666666667
+        ],
+        [
+          17.316000000000003,
+          178.74666666666664,
+          129.924,
+          213.5786666666667
+        ],
+        [
+          0.0,
+          173.77066666666667,
+          35.532,
+          203.62666666666667
+        ],
+        [
+          212.724,
+          179.576,
+          275.652,
+          196.16266666666667
+        ]
+      ],
+      "largest_box_area_ratio_288": 0.07066899074074075,
+      "group": "small"
+    },
+    {
+      "filename": "ILSVRC2012_val_00034658.JPEG",
+      "validation_id": 34658,
+      "wnid": "n04179913",
+      "class_index": 786,
+      "annotation_size": [
+        500,
+        375
+      ],
+      "boxes": [
+        {
+          "wnid": "n04179913",
+          "raw_xml_xyxy": [
+            283,
+            223,
+            350,
+            285
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n04179913",
+          "raw_xml_xyxy": [
+            345,
+            195,
+            399,
+            242
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n04179913",
+          "raw_xml_xyxy": [
+            147,
+            215,
+            230,
+            275
+          ],
+          "truncated": 0,
+          "difficult": 0
+        }
+      ],
+      "largest_box_area_ratio_original": 0.02656,
+      "relative_path": "val/n04179913/ILSVRC2012_val_00034658.JPEG",
+      "sha256": "937407b8f4de2dea9351f358fbda665573d76196fed9bf1aa9622180abb3b8db",
+      "image_size": [
+        500,
+        375
+      ],
+      "boxes_xyxy_288_clipped": [
+        [
+          171.32399999999998,
+          172.94133333333335,
+          226.79999999999995,
+          224.36
+        ],
+        [
+          222.65999999999997,
+          149.72,
+          267.372,
+          188.69866666666667
+        ],
+        [
+          58.715999999999994,
+          166.30666666666667,
+          127.44,
+          216.06666666666666
+        ]
+      ],
+      "largest_box_area_ratio_288": 0.04122909722222222,
+      "group": "small"
+    },
+    {
+      "filename": "ILSVRC2012_val_00034019.JPEG",
+      "validation_id": 34019,
+      "wnid": "n03838899",
+      "class_index": 683,
+      "annotation_size": [
+        300,
+        400
+      ],
+      "boxes": [
+        {
+          "wnid": "n03838899",
+          "raw_xml_xyxy": [
+            44,
+            36,
+            299,
+            380
+          ],
+          "truncated": 0,
+          "difficult": 0
+        }
+      ],
+      "largest_box_area_ratio_original": 0.731,
+      "relative_path": "val/n03838899/ILSVRC2012_val_00034019.JPEG",
+      "sha256": "6182ee8a0aa3ad2841b72b1e46bdfe66fe69debf4738dee5665b5e4b195f1ed5",
+      "image_size": [
+        300,
+        400
+      ],
+      "boxes_xyxy_288_clipped": [
+        [
+          33.61333333333334,
+          0.0,
+          288.0,
+          288.0
+        ]
+      ],
+      "largest_box_area_ratio_288": 0.883287037037037,
+      "group": "large"
+    },
+    {
+      "filename": "ILSVRC2012_val_00013229.JPEG",
+      "validation_id": 13229,
+      "wnid": "n01806567",
+      "class_index": 85,
+      "annotation_size": [
+        500,
+        400
+      ],
+      "boxes": [
+        {
+          "wnid": "n01806567",
+          "raw_xml_xyxy": [
+            84,
+            56,
+            466,
+            316
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n01806567",
+          "raw_xml_xyxy": [
+            310,
+            115,
+            498,
+            229
+          ],
+          "truncated": 0,
+          "difficult": 0
+        }
+      ],
+      "largest_box_area_ratio_original": 0.4966,
+      "relative_path": "val/n01806567/ILSVRC2012_val_00013229.JPEG",
+      "sha256": "b8895510357fb12cc23201f6f9099a788c9bb127c1a082bbc88f34e9e026b36d",
+      "image_size": [
+        500,
+        400
+      ],
+      "boxes_xyxy_288_clipped": [
+        [
+          15.183999999999997,
+          31.540000000000006,
+          288.0,
+          233.69
+        ],
+        [
+          190.56,
+          77.4125,
+          288.0,
+          166.0475
+        ]
+      ],
+      "largest_box_area_ratio_288": 0.6649034818672839,
+      "group": "large"
+    },
+    {
+      "filename": "ILSVRC2012_val_00035560.JPEG",
+      "validation_id": 35560,
+      "wnid": "n04179913",
+      "class_index": 786,
+      "annotation_size": [
+        500,
+        375
+      ],
+      "boxes": [
+        {
+          "wnid": "n04179913",
+          "raw_xml_xyxy": [
+            2,
+            2,
+            499,
+            338
+          ],
+          "truncated": 0,
+          "difficult": 0
+        }
+      ],
+      "largest_box_area_ratio_original": 0.890624,
+      "relative_path": "val/n04179913/ILSVRC2012_val_00035560.JPEG",
+      "sha256": "7a916dbfc5a52020e6ad34bd1bc55cc4ad0fe8cd62922bb35027341a56d9cd8f",
+      "image_size": [
+        500,
+        375
+      ],
+      "boxes_xyxy_288_clipped": [
+        [
+          0.0,
+          0.0,
+          288.0,
+          268.31466666666665
+        ]
+      ],
+      "largest_box_area_ratio_288": 0.9316481481481481,
+      "group": "large"
+    },
+    {
+      "filename": "ILSVRC2012_val_00024906.JPEG",
+      "validation_id": 24906,
+      "wnid": "n02951358",
+      "class_index": 472,
+      "annotation_size": [
+        500,
+        375
+      ],
+      "boxes": [
+        {
+          "wnid": "n02951358",
+          "raw_xml_xyxy": [
+            1,
+            160,
+            430,
+            347
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n02951358",
+          "raw_xml_xyxy": [
+            221,
+            153,
+            336,
+            178
+          ],
+          "truncated": 0,
+          "difficult": 0
+        },
+        {
+          "wnid": "n02951358",
+          "raw_xml_xyxy": [
+            3,
+            260,
+            433,
+            346
+          ],
+          "truncated": 0,
+          "difficult": 0
+        }
+      ],
+      "largest_box_area_ratio_original": 0.427856,
+      "relative_path": "val/n02951358/ILSVRC2012_val_00024906.JPEG",
+      "sha256": "90fb271a8c20b4791f70e9679396598595e9bef2451a0e223772df53b84e591a",
+      "image_size": [
+        500,
+        375
+      ],
+      "boxes_xyxy_288_clipped": [
+        [
+          0.0,
+          120.69333333333333,
+          288.0,
+          275.77866666666665
+        ],
+        [
+          119.988,
+          114.88799999999999,
+          215.20800000000003,
+          135.62133333333333
+        ],
+        [
+          0.0,
+          203.62666666666667,
+          288.0,
+          274.9493333333333
+        ]
+      ],
+      "largest_box_area_ratio_288": 0.5384907407407408,
+      "group": "large"
+    }
+  ]
+}
