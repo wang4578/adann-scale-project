@@ -1,0 +1,11 @@
+cohort,metric,baseline,candidate,samples,corrected,regressed,delta_pp,ci95_low_pp,ci95_high_pp
+imagenet-r-pilot,top1,single_view,mobile_fusion,196,7,5,1.0204081632653061,-2.5510204081632653,4.591836734693878
+imagenet-r-pilot,top5,single_view,mobile_fusion,196,8,8,0.0,-4.081632653061225,4.081632653061225
+imagenet-v2-pilot,top1,single_view,mobile_fusion,64,5,0,7.8125,1.5625,14.0625
+imagenet-v2-pilot,top5,single_view,mobile_fusion,64,3,1,3.125,-3.125,9.375
+imagenet-r-smoke,top1,single_view,mobile_fusion,64,4,2,3.125,-3.125,10.9375
+imagenet-r-smoke,top5,single_view,mobile_fusion,64,1,4,-4.6875,-12.5,1.5625
+caltech101-cpu,top1,single_view,mobile_fusion,645,8,6,0.31007751937984496,-0.6410513643659711,1.2520544512496228
+caltech101-cpu,top5,single_view,mobile_fusion,645,3,0,0.46511627906976744,0.0,0.9523809523809523
+oxford-pet-cpu,top1,single_view,mobile_fusion,998,17,9,0.8016032064128257,0.0,1.60481444332999
+oxford-pet-cpu,top5,single_view,mobile_fusion,998,3,2,0.10020040080160321,-0.30090270812437314,0.5020080321285141

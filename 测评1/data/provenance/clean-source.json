@@ -1,0 +1,12 @@
+{
+  "classes": 1000,
+  "complete_frozen_selection": true,
+  "layout": "val/<WNID>/ILSVRC2012_val_*.JPEG",
+  "materialized_index_sha256": "c6e7eaed69c8c725610a95641c3c4a8e6628f52b9be7c4ec44927d9408d8e4db",
+  "original_bytes": 138472158,
+  "samples": 1000,
+  "selection_sha256": "d71335aee54353f0a80edf267a06a1a8c3f7d6ac348698704485022400debbed",
+  "source": "https://huggingface.co/datasets/danaroth/imagenet_val",
+  "source_mode": "pinned_hf",
+  "source_revision": "902e934f29add99c41df91c56ba8d32ab06a474e"
+}

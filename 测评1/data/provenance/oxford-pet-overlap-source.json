@@ -1,0 +1,34 @@
+{
+  "dataset": "oxford-pet-overlap",
+  "official": "https://www.robots.ox.ac.uk/~vgg/data/pets/",
+  "download": "https://huggingface.co/datasets/timm/oxford-iiit-pet/resolve/main/data/test-00000-of-00001.parquet",
+  "archive_sha256": "0997d4744ee6740e96f17f56b40b97c70076a4e4dad565bc63d0ffd03906f754",
+  "selection": "all images of the declared categories in the source",
+  "class_to_wnid": {
+    "persian": "n02123394",
+    "siamese": "n02123597",
+    "beagle": "n02088364",
+    "boxer": "n02108089",
+    "chihuahua": "n02085620",
+    "keeshond": "n02112350",
+    "miniature_pinscher": "n02107312",
+    "pomeranian": "n02112018",
+    "pug": "n02110958",
+    "yorkshire_terrier": "n02094433"
+  },
+  "counts": {
+    "beagle": 100,
+    "boxer": 99,
+    "chihuahua": 100,
+    "keeshond": 99,
+    "miniature_pinscher": 100,
+    "persian": 100,
+    "pomeranian": 100,
+    "pug": 100,
+    "siamese": 100,
+    "yorkshire_terrier": 100
+  },
+  "samples": 998,
+  "scoring_classes": 1000,
+  "index_sha256": "34e0c940c925fac2b5bc53bc871258acb34ab1db0dcfdd475e0c38e8dd6348bb"
+}
