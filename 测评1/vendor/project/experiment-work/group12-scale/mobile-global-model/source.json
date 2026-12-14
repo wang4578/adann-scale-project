@@ -1,5 +1,0 @@
-{
-  "model": "timm/mobilenetv4_hybrid_medium.ix_e550_r256_in1k",
-  "revision": "e52eade7d435eb5dec7c61a1e466a1528f69f496",
-  "weights_sha256": "73386a2e0b9c5808e146233b28ebb5259881661196b601b1fbb4d39ed62352d9"
-}
