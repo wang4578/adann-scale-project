@@ -1,0 +1,162 @@
+{
+  "repository": "mrm8488/ImageNet1K-val",
+  "revision": "f004a913f9170e5ff39e63f6172ee3ae918197c9",
+  "files": [
+    {
+      "path": "data/train-00000-of-00014.parquet",
+      "size": 530013806,
+      "sha256": "912d097722f4051d22e212c19c88767b1a2ad4b5cb4c3f45fa748f7208c3ceff",
+      "rows": 3572,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00001-of-00014.parquet",
+      "size": 538614502,
+      "sha256": "010dd73afd2b2f8ba66f0ed05cca8c826ee62ec9710786580da65dd8fab0da92",
+      "rows": 3572,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00002-of-00014.parquet",
+      "size": 493309079,
+      "sha256": "b61aa7f3d966ae1815bba1479ceef7662f2f36921d34fdf661b4e6f7a64715da",
+      "rows": 3572,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00003-of-00014.parquet",
+      "size": 479877747,
+      "sha256": "ac35ea197a8c4ff8f5b5b433b753aadf65f1b597542ecf9e52fdb3fac1caee03",
+      "rows": 3572,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00004-of-00014.parquet",
+      "size": 494523139,
+      "sha256": "84182cb027e2139094c19089ef4ec931599f05670210a7eb8ac07a01fe121b29",
+      "rows": 3572,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00005-of-00014.parquet",
+      "size": 456640745,
+      "sha256": "8cf324cf53f4e057a69345b012b7c15e48292744dd6791978900607a49908aac",
+      "rows": 3572,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00006-of-00014.parquet",
+      "size": 458070590,
+      "sha256": "f2de53f764ca23f4d8907ac53d5e3a7eea51070e3900b0db5d260ff1d67c0052",
+      "rows": 3571,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00007-of-00014.parquet",
+      "size": 443797995,
+      "sha256": "a74f7ed520933c61add891536e1350641a69b4e7bbf136615029728e1ff1d344",
+      "rows": 3571,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00008-of-00014.parquet",
+      "size": 445418642,
+      "sha256": "15031dd3964988efd18a25de2116b642f85ac9b411ec4b57eaff08a6858d320d",
+      "rows": 3571,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00009-of-00014.parquet",
+      "size": 454009483,
+      "sha256": "e383e9c5e38417877b9a5aecfbf6b243dcd75ee627378101568103710ffaf696",
+      "rows": 3571,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00010-of-00014.parquet",
+      "size": 448984198,
+      "sha256": "1ce727439cc3710580ee39e6b277903c22720341ec669848205a094d2cf49101",
+      "rows": 3571,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00011-of-00014.parquet",
+      "size": 465515535,
+      "sha256": "ef8124e95f099beb616fd05076823e83173c3a100ef650655a39b1c4b8329643",
+      "rows": 3571,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00012-of-00014.parquet",
+      "size": 472303081,
+      "sha256": "1c5847da047b50ba53ae25bd1ceb133873d3564eb566428a8db188b3f39a1de8",
+      "rows": 3571,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    },
+    {
+      "path": "data/train-00013-of-00014.parquet",
+      "size": 511384625,
+      "sha256": "23429f4c3fe44192de8ca7d44273cfd9a9514e7bc16de3961d6052e79cc080b6",
+      "rows": 3571,
+      "columns": [
+        "image",
+        "label"
+      ],
+      "schema_metadata": {}
+    }
+  ],
+  "rows": 50000,
+  "bytes": 6692463167
+}
