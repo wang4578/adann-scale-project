@@ -1,0 +1,49 @@
+{
+  "sha": "bcb24a3c70cc32f3b64007053a36954207e2589f70671d92762edc9af1bd3951",
+  "verified": {
+    "dynamic_deitS.py": "5496cb8287fb0df696967b111fd9e255cde8bec717179f2f44b8cf703771fe5b",
+    "engine_ppo.py": "efbe633ddb45394ff60f6b1c6438313e93c89574c1b532faa7d1bf126c43c567",
+    "AdaptiveNN_ckpt.pth": "b7413f83fb5b99aeba76ff60c66c3049c6c4f4232c6f530e5e414ee214b2a316",
+    "training-index.json": "082b7a7d1012cc2b0392c09408e69e5d190730a6fff518352a98202e2dd1362e",
+    "validation-index.jsonl": "c9313880477c7ad221b891573fda286e015b0c60d8543a39916987185ee33365"
+  },
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA RTX A4500",
+  "seeds": [
+    73,
+    107,
+    191
+  ],
+  "epochs": 2,
+  "batch": 80,
+  "collect_batches": 10,
+  "ppo_epochs": 5,
+  "lr": 1e-05,
+  "weight_decay": 0.05,
+  "sigma": [
+    0.25,
+    0.1
+  ],
+  "gamma": 0.5,
+  "gae": 0.84,
+  "eps": 0.2,
+  "adv_norm": true,
+  "entropy": 0.01,
+  "eval_batch": 128,
+  "experiment": "926de67fc11b9a0333c913e21a4bfac01a9d8726ac50fe5caf8bfc82053421a2",
+  "scores": "49f2d6c631cd4f4e56a8154c3e2ebb48acd5a9bde46da3d28f727e156738e540",
+  "seed": 107,
+  "smoke": false,
+  "scale_lr": 0.0003,
+  "side": [
+    64,
+    160
+  ],
+  "order": [
+    "original",
+    "fixed",
+    "joint",
+    "forced112"
+  ]
+}
